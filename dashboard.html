@@ -279,8 +279,8 @@ function tdiLink(r) { return `<a href="${r.url}" target="_blank">${r.key}</a>`; 
 
 function drilldownFromTransitions(list, label) {
   openDrilldown(`Discoveries completed — ${label}`, `${list.length} issue(s)`,
-    ['Key', 'Summary', 'Exit date', 'Duration (days)', 'Allocation (days)'],
-    list.map(r => [tdiLink(r), r.summary, fmtDate(r.exit_time), r.duration_days!=null?fmt(r.duration_days):'–', fmt(r.alloc_days)]));
+    ['Key', 'Summary', 'Sprint', 'Exit date', 'Duration (days)', 'Allocation (days)'],
+    list.map(r => [tdiLink(r), r.summary, r.sprint || '–', fmtDate(r.exit_time), r.duration_days!=null?fmt(r.duration_days):'–', fmt(r.alloc_days)]));
 }
 function epicLink(e) { return `<a href="${e.url}" target="_blank">${e.key}</a>`; }
 // One row per TDI — all of that TDI's discovery epics (Comms zone or otherwise,
