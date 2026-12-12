@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:30:33.078770+00:00",
+  "generated_at": "2026-12-12T06:27:41.775085+00:00",
   "zone": "Communications Services",
   "window_cycles": 6,
   "current_in_discovery": [
@@ -89,7 +89,7 @@
       "rd_product_area": "Comms-GCN",
       "sprint": "270226",
       "tech_owner": "Ujjwal Kumar",
-      "design_owner": null,
+      "design_owner": "Anushka Gopalkrishnan",
       "milestone_date": "2027-01-05",
       "url": "https://talkdesk.atlassian.net/browse/TDI-18360"
     },
@@ -107,7 +107,7 @@
       "rd_product_area": "Comms-GCN",
       "sprint": "270226",
       "tech_owner": "Abhinav Rastogi",
-      "design_owner": null,
+      "design_owner": "Anushka Gopalkrishnan",
       "milestone_date": "2027-01-05",
       "url": "https://talkdesk.atlassian.net/browse/TDI-18359"
     },
@@ -200,6 +200,24 @@
       "design_owner": null,
       "milestone_date": null,
       "url": "https://talkdesk.atlassian.net/browse/TDI-18331"
+    },
+    {
+      "key": "TDI-18295",
+      "summary": "Mobile digital channel Notifications ",
+      "status": "In Discovery",
+      "fix_versions": [
+        "FY27Q4"
+      ],
+      "assignee": "Henrique Paulo",
+      "reporter": "Etikalapallen Bolikonda",
+      "product": "Conversations Mobile App",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "270101",
+      "tech_owner": "Henrique Paulo",
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-18295"
     },
     {
       "key": "TDI-18292",
@@ -1302,7 +1320,7 @@
       "id": "TDI-18295|2026-11-29T11:26:49.408000-07:00",
       "key": "TDI-18295",
       "summary": "Mobile digital channel Notifications ",
-      "status": "In Delivery",
+      "status": "In Discovery",
       "fix_versions": [
         "FY27Q4"
       ],
@@ -4195,6 +4213,41 @@
       "cycle_label": null
     },
     {
+      "id": "TDI-16931|2026-10-14T04:08:50.745000-06:00",
+      "key": "TDI-16931",
+      "summary": "IVR Options for Voicemail",
+      "status": "In Delivery",
+      "fix_versions": [
+        "FY27Q4"
+      ],
+      "assignee": "Puneet Kaushal",
+      "reporter": "Andr\u00e9 Maia",
+      "product": "Voice Platform",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "270115",
+      "tech_owner": "Sujan Hebbar H S",
+      "design_owner": "Jo\u00e3o Ribeiro Marques",
+      "milestone_date": "2026-11-06",
+      "url": "https://talkdesk.atlassian.net/browse/TDI-16931",
+      "exit_time": "2026-10-14T04:08:50.745000-06:00",
+      "entry_time": "2026-08-24T07:13:28.072000-06:00",
+      "duration_days": 50.871790196759264,
+      "alloc_days": 8.0,
+      "discovery_epics": [
+        {
+          "key": "VCS-6499",
+          "summary": "(DISCOVERY) IVR for Voicemail",
+          "status": "Done",
+          "alloc_days": 8.0,
+          "url": "https://talkdesk.atlassian.net/browse/VCS-6499",
+          "sprint": "261023 Ooty"
+        }
+      ],
+      "in_window": true,
+      "cycle_label": "261023"
+    },
+    {
       "id": "TDI-17419|2026-10-16T09:33:11.156000-06:00",
       "key": "TDI-17419",
       "summary": "VCID Verification for Transit Caller ID Sunset",
@@ -4265,37 +4318,71 @@
       "cycle_label": "261023"
     },
     {
-      "id": "TDI-17393|2026-10-08T05:56:30.404000-06:00",
-      "key": "TDI-17393",
-      "summary": "CC Foundations - Recordings",
+      "id": "TDI-17327|2026-11-27T08:14:35.491000-07:00",
+      "key": "TDI-17327",
+      "summary": "Custom Emergency Provider: route emergency calls to a customer-designated BYOC trunk",
       "status": "In Delivery",
       "fix_versions": [
         "FY27Q4"
       ],
-      "assignee": "Lu\u00eds Silva",
-      "reporter": "S\u00e9rgio Grosso",
-      "product": "Studio IVR",
-      "tdi_category": "NPI 4 Simple UI/Fix",
-      "rd_product_area": "Apps-Workforce",
+      "assignee": "Sushant Mishra",
+      "reporter": "Sreekanth Narayanan",
+      "product": "Emergency Services",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-GCN",
       "sprint": "270115",
-      "tech_owner": "Pedro Santos",
-      "design_owner": null,
-      "milestone_date": "2026-10-13",
-      "url": "https://talkdesk.atlassian.net/browse/TDI-17393",
-      "exit_time": "2026-10-08T05:56:30.404000-06:00",
-      "entry_time": "2026-09-30T07:54:14.505000-06:00",
-      "duration_days": 7.918239571759259,
-      "alloc_days": 3.0,
+      "tech_owner": "Suraj Anand",
+      "design_owner": "Hela Mylavarapu",
+      "milestone_date": "2026-12-02",
+      "url": "https://talkdesk.atlassian.net/browse/TDI-17327",
+      "exit_time": "2026-11-27T08:14:35.491000-07:00",
+      "entry_time": "2026-09-23T07:22:32.436000-06:00",
+      "duration_days": 65.07781313657406,
+      "alloc_days": 12.0,
       "discovery_epics": [
         {
-          "key": "VOICE-16367",
-          "summary": "[Discovery] VE Recordings Foundation",
+          "key": "NBR-12866",
+          "summary": "(DISCOVERY) Custom Emergency Provider: route emergency calls to a customer-designated BYOC trunk",
+          "status": "Canceled",
+          "alloc_days": 10.0,
+          "url": "https://talkdesk.atlassian.net/browse/NBR-12866",
+          "sprint": "261009 - PF, 270115 - PF"
+        },
+        {
+          "key": "IC-13059",
+          "summary": "[Discovery] Route emergency calls to a customer-designated BYOC trunk",
           "status": "Done",
-          "alloc_days": 3.0,
-          "url": "https://talkdesk.atlassian.net/browse/VOICE-16367",
-          "sprint": "261009 Convo Voice"
+          "alloc_days": 2.0,
+          "url": "https://talkdesk.atlassian.net/browse/IC-13059",
+          "sprint": "261204 - IC"
         }
       ],
+      "in_window": true,
+      "cycle_label": "261204"
+    },
+    {
+      "id": "TDI-16868|2026-10-16T04:48:46.445000-06:00",
+      "key": "TDI-16868",
+      "summary": "UC User Configuration of Call Forwarding and Call Waiting ",
+      "status": "In Delivery",
+      "fix_versions": [
+        "FY27Q4"
+      ],
+      "assignee": "Teresa Costa",
+      "reporter": "Ana Borges",
+      "product": "Office",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "261204, 261218",
+      "tech_owner": "Miguel Sanches",
+      "design_owner": "Jo\u00e3o Ribeiro Marques",
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-16868",
+      "exit_time": "2026-10-16T04:48:46.445000-06:00",
+      "entry_time": "2026-08-18T04:37:52.609000-06:00",
+      "duration_days": 59.0075675462963,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
       "in_window": true,
       "cycle_label": "261023"
     },
@@ -4343,10 +4430,97 @@
       "cycle_label": "261023"
     },
     {
+      "id": "TDI-17393|2026-10-08T05:56:30.404000-06:00",
+      "key": "TDI-17393",
+      "summary": "CC Foundations - Recordings",
+      "status": "In Delivery",
+      "fix_versions": [
+        "FY27Q4"
+      ],
+      "assignee": "Lu\u00eds Silva",
+      "reporter": "S\u00e9rgio Grosso",
+      "product": "Studio IVR",
+      "tdi_category": "NPI 4 Simple UI/Fix",
+      "rd_product_area": "Apps-Workforce",
+      "sprint": "270115",
+      "tech_owner": "Pedro Santos",
+      "design_owner": null,
+      "milestone_date": "2026-10-13",
+      "url": "https://talkdesk.atlassian.net/browse/TDI-17393",
+      "exit_time": "2026-10-08T05:56:30.404000-06:00",
+      "entry_time": "2026-09-30T07:54:14.505000-06:00",
+      "duration_days": 7.918239571759259,
+      "alloc_days": 3.0,
+      "discovery_epics": [
+        {
+          "key": "VOICE-16367",
+          "summary": "[Discovery] VE Recordings Foundation",
+          "status": "Done",
+          "alloc_days": 3.0,
+          "url": "https://talkdesk.atlassian.net/browse/VOICE-16367",
+          "sprint": "261009 Convo Voice"
+        }
+      ],
+      "in_window": true,
+      "cycle_label": "261023"
+    },
+    {
+      "id": "TDI-16688|2026-08-26T07:20:23.989000-06:00",
+      "key": "TDI-16688",
+      "summary": "Search contact by other attributes during a call",
+      "status": "In Delivery",
+      "fix_versions": [
+        "FY27Q4"
+      ],
+      "assignee": "Teresa Costa",
+      "reporter": "Ana Borges",
+      "product": "Conversations Voice Channel",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Apps-Omni",
+      "sprint": "261204, 261218",
+      "tech_owner": "Paula Botelho",
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-16688",
+      "exit_time": "2026-08-26T07:20:23.989000-06:00",
+      "entry_time": "2026-08-05T03:45:42.435000-06:00",
+      "duration_days": 21.149092060185186,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": true,
+      "cycle_label": "260911"
+    },
+    {
+      "id": "TDI-16838|2026-09-05T02:54:47.490000-06:00",
+      "key": "TDI-16838",
+      "summary": "Create Digital Channel wrapup parity in Mobile app for SMS, whatsapp and email.",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q4"
+      ],
+      "assignee": "Jo\u00e3o Teixeira",
+      "reporter": "Etikalapallen Bolikonda",
+      "product": "Conversations Mobile App",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "261204",
+      "tech_owner": "Jo\u00e3o Teixeira",
+      "design_owner": "Sofia Jusica",
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-16838",
+      "exit_time": "2026-09-05T02:54:47.490000-06:00",
+      "entry_time": null,
+      "duration_days": null,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": true,
+      "cycle_label": "260911"
+    },
+    {
       "id": "TDI-17333|2026-10-13T05:37:24.410000-06:00",
       "key": "TDI-17333",
       "summary": "Automate merge of dependabot bumps and ensure quality gates",
-      "status": "In Delivery",
+      "status": "GA",
       "fix_versions": [
         "FY27Q4"
       ],
@@ -4355,7 +4529,7 @@
       "product": null,
       "tdi_category": "Technology",
       "rd_product_area": "Comms-GCN",
-      "sprint": "270115",
+      "sprint": "261218",
       "tech_owner": "Jo\u00e3o Pires",
       "design_owner": null,
       "milestone_date": "2026-10-16",
@@ -4367,84 +4541,6 @@
       "discovery_epics": [],
       "in_window": true,
       "cycle_label": "261023"
-    },
-    {
-      "id": "TDI-16931|2026-10-14T04:08:50.745000-06:00",
-      "key": "TDI-16931",
-      "summary": "IVR Options for Voicemail",
-      "status": "In Delivery",
-      "fix_versions": [
-        "FY27Q4"
-      ],
-      "assignee": "Puneet Kaushal",
-      "reporter": "Andr\u00e9 Maia",
-      "product": "Voice Platform",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "270115",
-      "tech_owner": "Sujan Hebbar H S",
-      "design_owner": "Jo\u00e3o Ribeiro Marques",
-      "milestone_date": "2026-11-06",
-      "url": "https://talkdesk.atlassian.net/browse/TDI-16931",
-      "exit_time": "2026-10-14T04:08:50.745000-06:00",
-      "entry_time": "2026-08-24T07:13:28.072000-06:00",
-      "duration_days": 50.871790196759264,
-      "alloc_days": 8.0,
-      "discovery_epics": [
-        {
-          "key": "VCS-6499",
-          "summary": "(DISCOVERY) IVR for Voicemail",
-          "status": "Done",
-          "alloc_days": 8.0,
-          "url": "https://talkdesk.atlassian.net/browse/VCS-6499",
-          "sprint": "261023 Ooty"
-        }
-      ],
-      "in_window": true,
-      "cycle_label": "261023"
-    },
-    {
-      "id": "TDI-17327|2026-11-27T08:14:35.491000-07:00",
-      "key": "TDI-17327",
-      "summary": "Custom Emergency Provider: route emergency calls to a customer-designated BYOC trunk",
-      "status": "In Delivery",
-      "fix_versions": [
-        "FY27Q4"
-      ],
-      "assignee": "Sushant Mishra",
-      "reporter": "Sreekanth Narayanan",
-      "product": "Emergency Services",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "270115",
-      "tech_owner": "Suraj Anand",
-      "design_owner": "Hela Mylavarapu",
-      "milestone_date": "2026-12-02",
-      "url": "https://talkdesk.atlassian.net/browse/TDI-17327",
-      "exit_time": "2026-11-27T08:14:35.491000-07:00",
-      "entry_time": "2026-09-23T07:22:32.436000-06:00",
-      "duration_days": 65.07781313657406,
-      "alloc_days": 12.0,
-      "discovery_epics": [
-        {
-          "key": "NBR-12866",
-          "summary": "(DISCOVERY) Custom Emergency Provider: route emergency calls to a customer-designated BYOC trunk",
-          "status": "Canceled",
-          "alloc_days": 10.0,
-          "url": "https://talkdesk.atlassian.net/browse/NBR-12866",
-          "sprint": "261009 - PF, 270115 - PF"
-        },
-        {
-          "key": "IC-13059",
-          "summary": "[Discovery] Route emergency calls to a customer-designated BYOC trunk",
-          "status": "Done",
-          "alloc_days": 2.0,
-          "url": "https://talkdesk.atlassian.net/browse/IC-13059",
-          "sprint": "261204 - IC"
-        }
-      ],
-      "in_window": true,
-      "cycle_label": "261204"
     },
     {
       "id": "TDI-17109|2026-11-27T08:19:04.993000-07:00",
@@ -4525,111 +4621,6 @@
       "cycle_label": "261023"
     },
     {
-      "id": "TDI-16629|2026-07-20T05:47:44.336000-06:00",
-      "key": "TDI-16629",
-      "summary": "Containerised behavioural acceptance tests for VCIS",
-      "status": "Preview",
-      "fix_versions": [
-        "FY27Q3",
-        "FY27Q4"
-      ],
-      "assignee": "Lu\u00eds Silva",
-      "reporter": "Lu\u00eds Silva",
-      "product": "Conversations Voice Channel",
-      "tdi_category": "Technology",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "270115, 261023",
-      "tech_owner": "Bruno Carreira",
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-16629",
-      "exit_time": "2026-07-20T05:47:44.336000-06:00",
-      "entry_time": null,
-      "duration_days": null,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": true,
-      "cycle_label": "260731"
-    },
-    {
-      "id": "TDI-16868|2026-10-16T04:48:46.445000-06:00",
-      "key": "TDI-16868",
-      "summary": "UC User Configuration of Call Forwarding and Call Waiting ",
-      "status": "In Delivery",
-      "fix_versions": [
-        "FY27Q4"
-      ],
-      "assignee": "Teresa Costa",
-      "reporter": "Ana Borges",
-      "product": "Office",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "261204, 261218",
-      "tech_owner": "Miguel Sanches",
-      "design_owner": "Jo\u00e3o Ribeiro Marques",
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-16868",
-      "exit_time": "2026-10-16T04:48:46.445000-06:00",
-      "entry_time": "2026-08-18T04:37:52.609000-06:00",
-      "duration_days": 59.0075675462963,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": true,
-      "cycle_label": "261023"
-    },
-    {
-      "id": "TDI-16688|2026-08-26T07:20:23.989000-06:00",
-      "key": "TDI-16688",
-      "summary": "Search contact by other attributes during a call",
-      "status": "In Delivery",
-      "fix_versions": [
-        "FY27Q4"
-      ],
-      "assignee": "Teresa Costa",
-      "reporter": "Ana Borges",
-      "product": "Conversations Voice Channel",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Apps-Omni",
-      "sprint": "261204, 261218",
-      "tech_owner": "Paula Botelho",
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-16688",
-      "exit_time": "2026-08-26T07:20:23.989000-06:00",
-      "entry_time": "2026-08-05T03:45:42.435000-06:00",
-      "duration_days": 21.149092060185186,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": true,
-      "cycle_label": "260911"
-    },
-    {
-      "id": "TDI-16838|2026-09-05T02:54:47.490000-06:00",
-      "key": "TDI-16838",
-      "summary": "Create Digital Channel wrapup parity in Mobile app for SMS, whatsapp and email.",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q4"
-      ],
-      "assignee": "Jo\u00e3o Teixeira",
-      "reporter": "Etikalapallen Bolikonda",
-      "product": "Conversations Mobile App",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "261204",
-      "tech_owner": "Jo\u00e3o Teixeira",
-      "design_owner": "Sofia Jusica",
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-16838",
-      "exit_time": "2026-09-05T02:54:47.490000-06:00",
-      "entry_time": null,
-      "duration_days": null,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": true,
-      "cycle_label": "260911"
-    },
-    {
       "id": "TDI-16608|2026-08-11T12:09:56.616000-06:00",
       "key": "TDI-16608",
       "summary": "Numbers Management - Minimum retention period",
@@ -4663,6 +4654,32 @@
       ],
       "in_window": true,
       "cycle_label": "260911"
+    },
+    {
+      "id": "TDI-16528|2026-09-24T05:41:01.662000-06:00",
+      "key": "TDI-16528",
+      "summary": "AI Interpreter: Real-Time Voice Translation",
+      "status": "Preview",
+      "fix_versions": [
+        "FY27Q4"
+      ],
+      "assignee": "Henrique Paulo",
+      "reporter": "Andr\u00e9 Maia",
+      "product": "Voice Platform",
+      "tdi_category": "NPI 1 Strategic",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "261204, 261218",
+      "tech_owner": "Bruno Carreira",
+      "design_owner": "Jo\u00e3o Ribeiro Marques",
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-16528",
+      "exit_time": "2026-09-24T05:41:01.662000-06:00",
+      "entry_time": "2026-08-04T03:43:50.171000-06:00",
+      "duration_days": 51.08138299768519,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": true,
+      "cycle_label": "261023"
     },
     {
       "id": "TDI-16408|2026-08-19T01:57:37.291000-06:00",
@@ -4700,30 +4717,84 @@
       "cycle_label": "260911"
     },
     {
-      "id": "TDI-16528|2026-09-24T05:41:01.662000-06:00",
-      "key": "TDI-16528",
-      "summary": "AI Interpreter: Real-Time Voice Translation",
-      "status": "Preview",
+      "id": "TDI-16371|2026-09-03T03:27:07-06:00",
+      "key": "TDI-16371",
+      "summary": "WhatsApp Business Voice - Call reports and billing",
+      "status": "In Delivery",
       "fix_versions": [
         "FY27Q4"
       ],
-      "assignee": "Henrique Paulo",
-      "reporter": "Andr\u00e9 Maia",
-      "product": "Voice Platform",
-      "tdi_category": "NPI 1 Strategic",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "261204, 261218",
-      "tech_owner": "Bruno Carreira",
+      "assignee": "Puneet Kaushal",
+      "reporter": "Sreekanth Narayanan",
+      "product": "WhatsApp Business Voice",
+      "tdi_category": "NPI 2 Major Customer Value",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "270115",
+      "tech_owner": "Pedro Santos",
       "design_owner": "Jo\u00e3o Ribeiro Marques",
       "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-16528",
-      "exit_time": "2026-09-24T05:41:01.662000-06:00",
-      "entry_time": "2026-08-04T03:43:50.171000-06:00",
-      "duration_days": 51.08138299768519,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-16371",
+      "exit_time": "2026-09-03T03:27:07-06:00",
+      "entry_time": "2026-07-03T08:23:55.245000-06:00",
+      "duration_days": 61.79388605324074,
       "alloc_days": 0.0,
       "discovery_epics": [],
       "in_window": true,
-      "cycle_label": "261023"
+      "cycle_label": "260911"
+    },
+    {
+      "id": "TDI-16629|2026-07-20T05:47:44.336000-06:00",
+      "key": "TDI-16629",
+      "summary": "Containerised behavioural acceptance tests for VCIS",
+      "status": "Preview",
+      "fix_versions": [
+        "FY27Q3",
+        "FY27Q4"
+      ],
+      "assignee": "Lu\u00eds Silva",
+      "reporter": "Lu\u00eds Silva",
+      "product": "Conversations Voice Channel",
+      "tdi_category": "Technology",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "270115, 261023",
+      "tech_owner": "Bruno Carreira",
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-16629",
+      "exit_time": "2026-07-20T05:47:44.336000-06:00",
+      "entry_time": null,
+      "duration_days": null,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": true,
+      "cycle_label": "260731"
+    },
+    {
+      "id": "TDI-16626|2026-08-06T08:29:40.921000-06:00",
+      "key": "TDI-16626",
+      "summary": "Honor user identity on terminate-on-logout from CCAAS Critical Consumer",
+      "status": "Preview",
+      "fix_versions": [
+        "FY27Q3",
+        "FY28Q1"
+      ],
+      "assignee": "Lu\u00eds Silva",
+      "reporter": "Lu\u00eds Silva",
+      "product": "Conversations Voice Channel",
+      "tdi_category": "Technology",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "270226, 261023",
+      "tech_owner": "Bruno Carreira",
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-16626",
+      "exit_time": "2026-08-06T08:29:40.921000-06:00",
+      "entry_time": "2026-07-20T04:59:39.915000-06:00",
+      "duration_days": 17.14584497685185,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": true,
+      "cycle_label": "260911"
     },
     {
       "id": "TDI-16311|2026-10-26T06:35:57.419000-06:00",
@@ -4760,59 +4831,6 @@
       ],
       "in_window": true,
       "cycle_label": "261204"
-    },
-    {
-      "id": "TDI-16626|2026-08-06T08:29:40.921000-06:00",
-      "key": "TDI-16626",
-      "summary": "Honor user identity on terminate-on-logout from CCAAS Critical Consumer",
-      "status": "Preview",
-      "fix_versions": [
-        "FY27Q3",
-        "FY28Q1"
-      ],
-      "assignee": "Lu\u00eds Silva",
-      "reporter": "Lu\u00eds Silva",
-      "product": "Conversations Voice Channel",
-      "tdi_category": "Technology",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "270226, 261023",
-      "tech_owner": "Bruno Carreira",
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-16626",
-      "exit_time": "2026-08-06T08:29:40.921000-06:00",
-      "entry_time": "2026-07-20T04:59:39.915000-06:00",
-      "duration_days": 17.14584497685185,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": true,
-      "cycle_label": "260911"
-    },
-    {
-      "id": "TDI-16371|2026-09-03T03:27:07-06:00",
-      "key": "TDI-16371",
-      "summary": "WhatsApp Business Voice - Call reports and billing",
-      "status": "In Delivery",
-      "fix_versions": [
-        "FY27Q4"
-      ],
-      "assignee": "Puneet Kaushal",
-      "reporter": "Sreekanth Narayanan",
-      "product": "WhatsApp Business Voice",
-      "tdi_category": "NPI 2 Major Customer Value",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "270115",
-      "tech_owner": "Pedro Santos",
-      "design_owner": "Jo\u00e3o Ribeiro Marques",
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-16371",
-      "exit_time": "2026-09-03T03:27:07-06:00",
-      "entry_time": "2026-07-03T08:23:55.245000-06:00",
-      "duration_days": 61.79388605324074,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": true,
-      "cycle_label": "260911"
     },
     {
       "id": "TDI-16344|2026-09-07T08:20:26.247000-06:00",
@@ -4885,6 +4903,68 @@
       "cycle_label": "261204"
     },
     {
+      "id": "TDI-16308|2026-11-24T02:04:33.907000-07:00",
+      "key": "TDI-16308",
+      "summary": "WhatsApp Business Voice - Outbound voice calls",
+      "status": "In Delivery",
+      "fix_versions": [
+        "FY27Q4"
+      ],
+      "assignee": "Pedro Moita",
+      "reporter": "Sreekanth Narayanan",
+      "product": "WhatsApp Business Voice",
+      "tdi_category": "NPI 2 Major Customer Value",
+      "rd_product_area": "Apps-Omni",
+      "sprint": "270115",
+      "tech_owner": "Pedro Santos",
+      "design_owner": "Jo\u00e3o Ribeiro Marques",
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-16308",
+      "exit_time": "2026-11-24T02:04:33.907000-07:00",
+      "entry_time": "2026-11-03T02:12:00.126000-07:00",
+      "duration_days": 20.99483542824074,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": true,
+      "cycle_label": "261204"
+    },
+    {
+      "id": "TDI-16183|2026-10-14T05:06:48.850000-06:00",
+      "key": "TDI-16183",
+      "summary": "Studio IVR Forward to extension",
+      "status": "Cancelled",
+      "fix_versions": [
+        "FY27Q3",
+        "FY27Q4"
+      ],
+      "assignee": "Puneet Kaushal",
+      "reporter": "Ana Borges",
+      "product": "Studio IVR",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "261204",
+      "tech_owner": "Sanchit Gusain",
+      "design_owner": "Hugo Frade",
+      "milestone_date": "2026-10-16",
+      "url": "https://talkdesk.atlassian.net/browse/TDI-16183",
+      "exit_time": "2026-10-14T05:06:48.850000-06:00",
+      "entry_time": "2026-07-14T04:34:02.161000-06:00",
+      "duration_days": 92.02276260416667,
+      "alloc_days": 10.0,
+      "discovery_epics": [
+        {
+          "key": "VS-2816",
+          "summary": "(DISCOVERY) Forward to external number - support flexible number formats (non-E.164) ",
+          "status": "Done",
+          "alloc_days": 10.0,
+          "url": "https://talkdesk.atlassian.net/browse/VS-2816",
+          "sprint": "260925 Kodaikanal"
+        }
+      ],
+      "in_window": true,
+      "cycle_label": "261023"
+    },
+    {
       "id": "TDI-16237|2026-12-04T12:10:56.251000-07:00",
       "key": "TDI-16237",
       "summary": "Support multiple Company Addresses in Emergency Calling Services",
@@ -4946,66 +5026,30 @@
       "cycle_label": "260911"
     },
     {
-      "id": "TDI-16183|2026-10-14T05:06:48.850000-06:00",
-      "key": "TDI-16183",
-      "summary": "Studio IVR Forward to extension",
-      "status": "Cancelled",
+      "id": "TDI-15985|2026-08-12T09:20:12.215000-06:00",
+      "key": "TDI-15985",
+      "summary": "Extension Number Visibility for Agents",
+      "status": "Preview",
       "fix_versions": [
-        "FY27Q3",
-        "FY27Q4"
+        "FY27Q3"
       ],
-      "assignee": "Puneet Kaushal",
+      "assignee": "Teresa Costa",
       "reporter": "Ana Borges",
-      "product": "Studio IVR",
+      "product": "Office",
       "tdi_category": "NPI 3 Incremental Customer Value",
       "rd_product_area": "Comms-VoiceCore",
-      "sprint": "261204",
-      "tech_owner": "Sanchit Gusain",
-      "design_owner": "Hugo Frade",
-      "milestone_date": "2026-10-16",
-      "url": "https://talkdesk.atlassian.net/browse/TDI-16183",
-      "exit_time": "2026-10-14T05:06:48.850000-06:00",
-      "entry_time": "2026-07-14T04:34:02.161000-06:00",
-      "duration_days": 92.02276260416667,
-      "alloc_days": 10.0,
-      "discovery_epics": [
-        {
-          "key": "VS-2816",
-          "summary": "(DISCOVERY) Forward to external number - support flexible number formats (non-E.164) ",
-          "status": "Done",
-          "alloc_days": 10.0,
-          "url": "https://talkdesk.atlassian.net/browse/VS-2816",
-          "sprint": "260925 Kodaikanal"
-        }
-      ],
-      "in_window": true,
-      "cycle_label": "261023"
-    },
-    {
-      "id": "TDI-16308|2026-11-24T02:04:33.907000-07:00",
-      "key": "TDI-16308",
-      "summary": "WhatsApp Business Voice - Outbound voice calls",
-      "status": "In Delivery",
-      "fix_versions": [
-        "FY27Q4"
-      ],
-      "assignee": "Pedro Moita",
-      "reporter": "Sreekanth Narayanan",
-      "product": "WhatsApp Business Voice",
-      "tdi_category": "NPI 2 Major Customer Value",
-      "rd_product_area": "Apps-Omni",
-      "sprint": "270115",
+      "sprint": "261009, 261023",
       "tech_owner": "Pedro Santos",
       "design_owner": "Jo\u00e3o Ribeiro Marques",
       "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-16308",
-      "exit_time": "2026-11-24T02:04:33.907000-07:00",
-      "entry_time": "2026-11-03T02:12:00.126000-07:00",
-      "duration_days": 20.99483542824074,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15985",
+      "exit_time": "2026-08-12T09:20:12.215000-06:00",
+      "entry_time": "2026-06-01T09:33:01.800000-06:00",
+      "duration_days": 71.9910927662037,
       "alloc_days": 0.0,
       "discovery_epics": [],
       "in_window": true,
-      "cycle_label": "261204"
+      "cycle_label": "260911"
     },
     {
       "id": "TDI-16147|2026-09-01T23:09:46.198000-06:00",
@@ -5077,32 +5121,6 @@
       "cycle_label": "260731"
     },
     {
-      "id": "TDI-15985|2026-08-12T09:20:12.215000-06:00",
-      "key": "TDI-15985",
-      "summary": "Extension Number Visibility for Agents",
-      "status": "Preview",
-      "fix_versions": [
-        "FY27Q3"
-      ],
-      "assignee": "Teresa Costa",
-      "reporter": "Ana Borges",
-      "product": "Office",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "261009, 261023",
-      "tech_owner": "Pedro Santos",
-      "design_owner": "Jo\u00e3o Ribeiro Marques",
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15985",
-      "exit_time": "2026-08-12T09:20:12.215000-06:00",
-      "entry_time": "2026-06-01T09:33:01.800000-06:00",
-      "duration_days": 71.9910927662037,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": true,
-      "cycle_label": "260911"
-    },
-    {
       "id": "TDI-15811|2026-06-09T04:11:42.933000-06:00",
       "key": "TDI-15811",
       "summary": "Blind transfers using Assignment system: Transfer to Queues - Voicemail",
@@ -5125,79 +5143,6 @@
       "duration_days": 20.852409664351853,
       "alloc_days": 0.0,
       "discovery_epics": [],
-      "in_window": true,
-      "cycle_label": "260619"
-    },
-    {
-      "id": "TDI-15838|2026-09-01T23:59:39.314000-06:00",
-      "key": "TDI-15838",
-      "summary": "Time of Day Call Routing Governance",
-      "status": "In Delivery",
-      "fix_versions": [
-        "FY27Q3",
-        "FY27Q4"
-      ],
-      "assignee": "Puneet Kaushal",
-      "reporter": "Kaustubh Inamdar",
-      "product": "Voice Platform",
-      "tdi_category": "NPI 2 Major Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "261204, 261218",
-      "tech_owner": "Suraj Korukonda",
-      "design_owner": "Anushka Gopalkrishnan",
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15838",
-      "exit_time": "2026-09-01T23:59:39.314000-06:00",
-      "entry_time": "2026-06-01T08:41:43.379000-06:00",
-      "duration_days": 92.63745295138888,
-      "alloc_days": 10.0,
-      "discovery_epics": [
-        {
-          "key": "VCS-5747",
-          "summary": "Time of Day Routing (Discovery)",
-          "status": "Done",
-          "alloc_days": 10.0,
-          "url": "https://talkdesk.atlassian.net/browse/VCS-5747",
-          "sprint": "260828 Ooty"
-        }
-      ],
-      "in_window": true,
-      "cycle_label": "260911"
-    },
-    {
-      "id": "TDI-15704|2026-06-03T17:46:49.174000-06:00",
-      "key": "TDI-15704",
-      "summary": "Billing for PSTN calls in the Voice Platform",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q2",
-        "FY27Q3",
-        "FY27Q4"
-      ],
-      "assignee": "Sushant Mishra",
-      "reporter": "S\u00e9rgio Grosso",
-      "product": "Office",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "260731, 261204, 261106",
-      "tech_owner": "Pedro Santos",
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15704",
-      "exit_time": "2026-06-03T17:46:49.174000-06:00",
-      "entry_time": "2026-05-20T04:19:16.275000-06:00",
-      "duration_days": 14.56079744212963,
-      "alloc_days": 5.0,
-      "discovery_epics": [
-        {
-          "key": "IC-12008",
-          "summary": "[Discovery]- UC PSTN Billing \u2014 CDR emission from peering Kamailio",
-          "status": "Done",
-          "alloc_days": 5.0,
-          "url": "https://talkdesk.atlassian.net/browse/IC-12008",
-          "sprint": "260703 - IC"
-        }
-      ],
       "in_window": true,
       "cycle_label": "260619"
     },
@@ -5254,76 +5199,6 @@
       "cycle_label": "260911"
     },
     {
-      "id": "TDI-15659|2026-05-21T03:00:35.520000-06:00",
-      "key": "TDI-15659",
-      "summary": "Conversations App Dedicated Lines (DID)",
-      "status": "Preview",
-      "fix_versions": [
-        "FY27Q3",
-        "FY27Q4"
-      ],
-      "assignee": "Pedro Santos",
-      "reporter": "S\u00e9rgio Grosso",
-      "product": "Office",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "270115, 260911, 261023",
-      "tech_owner": "Pedro Santos",
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15659",
-      "exit_time": "2026-05-21T03:00:35.520000-06:00",
-      "entry_time": "2026-04-27T16:04:29.524000-06:00",
-      "duration_days": 23.455624953703705,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": true,
-      "cycle_label": "260619"
-    },
-    {
-      "id": "TDI-15951|2026-12-02T01:23:06.132000-07:00",
-      "key": "TDI-15951",
-      "summary": "US/CAN Emergency Call Lifecycle on the Voice Platform",
-      "status": "Ready to Plan",
-      "fix_versions": [
-        "FY28Q1"
-      ],
-      "assignee": "Santhosh Reddy Billa",
-      "reporter": "Sreekanth Narayanan",
-      "product": "Emergency Services",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceIntegrations",
-      "sprint": null,
-      "tech_owner": "Ganesh Raaja Natarajan",
-      "design_owner": "Hela Mylavarapu",
-      "milestone_date": "2026-11-30",
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15951",
-      "exit_time": "2026-12-02T01:23:06.132000-07:00",
-      "entry_time": "2026-08-10T08:08:28.833000-06:00",
-      "duration_days": 113.76015392361111,
-      "alloc_days": 9.0,
-      "discovery_epics": [
-        {
-          "key": "VPLAT-2665",
-          "summary": "(Discovery) US/CAN Emergency Call Lifecycle on the Voice Platform",
-          "status": "Done",
-          "alloc_days": 7.0,
-          "url": "https://talkdesk.atlassian.net/browse/VPLAT-2665",
-          "sprint": "261204 Gangtok 43"
-        },
-        {
-          "key": "NBR-14132",
-          "summary": "(Discovery) e911-api: Site emergency settings for US/CAN Emergency Call Lifecycle",
-          "status": "In Progress",
-          "alloc_days": 2.0,
-          "url": "https://talkdesk.atlassian.net/browse/NBR-14132",
-          "sprint": "Spill Overs / Paused, 261204 - PF"
-        }
-      ],
-      "in_window": true,
-      "cycle_label": "261204"
-    },
-    {
       "id": "TDI-15702|2026-05-08T04:31:22.183000-06:00",
       "key": "TDI-15702",
       "summary": "Conversations App - user to user transfer to  PSTN",
@@ -5351,31 +5226,76 @@
       "cycle_label": null
     },
     {
-      "id": "TDI-15660|2026-06-03T17:32:34.676000-06:00",
-      "key": "TDI-15660",
-      "summary": "N-Way Conference on User to User calls",
-      "status": "In Delivery",
+      "id": "TDI-15704|2026-06-03T17:46:49.174000-06:00",
+      "key": "TDI-15704",
+      "summary": "Billing for PSTN calls in the Voice Platform",
+      "status": "GA",
       "fix_versions": [
+        "FY27Q2",
         "FY27Q3",
         "FY27Q4"
       ],
-      "assignee": "Lu\u00eds Silva",
+      "assignee": "Sushant Mishra",
       "reporter": "S\u00e9rgio Grosso",
       "product": "Office",
       "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "261204, 261218",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "260731, 261204, 261106",
       "tech_owner": "Pedro Santos",
-      "design_owner": "Jo\u00e3o Ribeiro Marques",
+      "design_owner": null,
       "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15660",
-      "exit_time": "2026-06-03T17:32:34.676000-06:00",
-      "entry_time": "2026-05-08T04:31:29.486000-06:00",
-      "duration_days": 26.542421180555554,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15704",
+      "exit_time": "2026-06-03T17:46:49.174000-06:00",
+      "entry_time": "2026-05-20T04:19:16.275000-06:00",
+      "duration_days": 14.56079744212963,
+      "alloc_days": 5.0,
+      "discovery_epics": [
+        {
+          "key": "IC-12008",
+          "summary": "[Discovery]- UC PSTN Billing \u2014 CDR emission from peering Kamailio",
+          "status": "Done",
+          "alloc_days": 5.0,
+          "url": "https://talkdesk.atlassian.net/browse/IC-12008",
+          "sprint": "260703 - IC"
+        }
+      ],
       "in_window": true,
       "cycle_label": "260619"
+    },
+    {
+      "id": "TDI-15667|2026-07-09T10:42:21.536000-06:00",
+      "key": "TDI-15667",
+      "summary": "Remove Twilio's hard dependency on VCIS",
+      "status": "Internal",
+      "fix_versions": [
+        "FY27Q3"
+      ],
+      "assignee": "Paulo Figueiredo",
+      "reporter": "Lu\u00eds Silva",
+      "product": "Voice Platform",
+      "tdi_category": "Technology",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "260911",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15667",
+      "exit_time": "2026-07-09T10:42:21.536000-06:00",
+      "entry_time": "2026-05-22T04:51:45.910000-06:00",
+      "duration_days": 48.24346789351852,
+      "alloc_days": 5.0,
+      "discovery_epics": [
+        {
+          "key": "VCI-5112",
+          "summary": "Remove Twilio's hard dependency on VCIS (Discovery)",
+          "status": "Done",
+          "alloc_days": 5.0,
+          "url": "https://talkdesk.atlassian.net/browse/VCI-5112",
+          "sprint": "260619 - Aeon"
+        }
+      ],
+      "in_window": true,
+      "cycle_label": "260731"
     },
     {
       "id": "TDI-15950|2026-09-09T07:42:22.884000-06:00",
@@ -5438,39 +5358,94 @@
       "cycle_label": "260911"
     },
     {
-      "id": "TDI-15667|2026-07-09T10:42:21.536000-06:00",
-      "key": "TDI-15667",
-      "summary": "Remove Twilio's hard dependency on VCIS",
+      "id": "TDI-15660|2026-06-03T17:32:34.676000-06:00",
+      "key": "TDI-15660",
+      "summary": "N-Way Conference on User to User calls",
+      "status": "In Delivery",
+      "fix_versions": [
+        "FY27Q3",
+        "FY27Q4"
+      ],
+      "assignee": "Lu\u00eds Silva",
+      "reporter": "S\u00e9rgio Grosso",
+      "product": "Office",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "261204, 261218",
+      "tech_owner": "Pedro Santos",
+      "design_owner": "Jo\u00e3o Ribeiro Marques",
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15660",
+      "exit_time": "2026-06-03T17:32:34.676000-06:00",
+      "entry_time": "2026-05-08T04:31:29.486000-06:00",
+      "duration_days": 26.542421180555554,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": true,
+      "cycle_label": "260619"
+    },
+    {
+      "id": "TDI-15838|2026-09-01T23:59:39.314000-06:00",
+      "key": "TDI-15838",
+      "summary": "Time of Day Call Routing Governance",
       "status": "Internal",
       "fix_versions": [
-        "FY27Q3"
+        "FY27Q3",
+        "FY27Q4"
       ],
-      "assignee": "Paulo Figueiredo",
-      "reporter": "Lu\u00eds Silva",
+      "assignee": "Puneet Kaushal",
+      "reporter": "Kaustubh Inamdar",
       "product": "Voice Platform",
-      "tdi_category": "Technology",
+      "tdi_category": "NPI 2 Major Customer Value",
       "rd_product_area": "Comms-VoiceCore",
-      "sprint": "260911",
-      "tech_owner": null,
-      "design_owner": null,
+      "sprint": "261204, 261218",
+      "tech_owner": "Suraj Korukonda",
+      "design_owner": "Anushka Gopalkrishnan",
       "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15667",
-      "exit_time": "2026-07-09T10:42:21.536000-06:00",
-      "entry_time": "2026-05-22T04:51:45.910000-06:00",
-      "duration_days": 48.24346789351852,
-      "alloc_days": 5.0,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15838",
+      "exit_time": "2026-09-01T23:59:39.314000-06:00",
+      "entry_time": "2026-06-01T08:41:43.379000-06:00",
+      "duration_days": 92.63745295138888,
+      "alloc_days": 10.0,
       "discovery_epics": [
         {
-          "key": "VCI-5112",
-          "summary": "Remove Twilio's hard dependency on VCIS (Discovery)",
+          "key": "VCS-5747",
+          "summary": "Time of Day Routing (Discovery)",
           "status": "Done",
-          "alloc_days": 5.0,
-          "url": "https://talkdesk.atlassian.net/browse/VCI-5112",
-          "sprint": "260619 - Aeon"
+          "alloc_days": 10.0,
+          "url": "https://talkdesk.atlassian.net/browse/VCS-5747",
+          "sprint": "260828 Ooty"
         }
       ],
       "in_window": true,
-      "cycle_label": "260731"
+      "cycle_label": "260911"
+    },
+    {
+      "id": "TDI-15659|2026-05-21T03:00:35.520000-06:00",
+      "key": "TDI-15659",
+      "summary": "Conversations App Dedicated Lines (DID)",
+      "status": "Preview",
+      "fix_versions": [
+        "FY27Q3",
+        "FY27Q4"
+      ],
+      "assignee": "Pedro Santos",
+      "reporter": "S\u00e9rgio Grosso",
+      "product": "Office",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "270115, 260911, 261023",
+      "tech_owner": "Pedro Santos",
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15659",
+      "exit_time": "2026-05-21T03:00:35.520000-06:00",
+      "entry_time": "2026-04-27T16:04:29.524000-06:00",
+      "duration_days": 23.455624953703705,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": true,
+      "cycle_label": "260619"
     },
     {
       "id": "TDI-15646|2026-06-08T04:09:45.309000-06:00",
@@ -5497,41 +5472,6 @@
       "discovery_epics": [],
       "in_window": true,
       "cycle_label": "260619"
-    },
-    {
-      "id": "TDI-15453|2026-04-20T03:22:38.257000-06:00",
-      "key": "TDI-15453",
-      "summary": "VDI - Virtual Desktop Support - multi-provider support",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q2"
-      ],
-      "assignee": "Rachitha B R",
-      "reporter": "Andr\u00e9 Maia",
-      "product": "VDI Connect",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "260731, 260619, 260703",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15453",
-      "exit_time": "2026-04-20T03:22:38.257000-06:00",
-      "entry_time": null,
-      "duration_days": null,
-      "alloc_days": 15.0,
-      "discovery_epics": [
-        {
-          "key": "VS-2596",
-          "summary": "[Discovery] Selective Enablement of VDI apps for Elite (+) customers ",
-          "status": "Done",
-          "alloc_days": 15.0,
-          "url": "https://talkdesk.atlassian.net/browse/VS-2596",
-          "sprint": "260313 Kodaikanal, 260410 Kodaikanal, 260605 Kodaikanal"
-        }
-      ],
-      "in_window": false,
-      "cycle_label": null
     },
     {
       "id": "TDI-15631|2026-09-03T04:14:10.923000-06:00",
@@ -5569,41 +5509,6 @@
       "cycle_label": "260911"
     },
     {
-      "id": "TDI-15447|2026-07-22T03:21:56.146000-06:00",
-      "key": "TDI-15447",
-      "summary": "Callback - Play custom message to the contact when the agent disconnects",
-      "status": "Ready to Plan",
-      "fix_versions": [
-        "FY27Q4"
-      ],
-      "assignee": "Puneet Kaushal",
-      "reporter": "S\u00e9rgio Grosso",
-      "product": "Studio IVR",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": null,
-      "tech_owner": "Suraj Korukonda",
-      "design_owner": "Hugo Frade",
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15447",
-      "exit_time": "2026-07-22T03:21:56.146000-06:00",
-      "entry_time": "2026-05-26T05:59:55.501000-06:00",
-      "duration_days": 56.89028524305555,
-      "alloc_days": 5.0,
-      "discovery_epics": [
-        {
-          "key": "VS-2674",
-          "summary": "Callback re-ring agent - Discovery",
-          "status": "Done",
-          "alloc_days": 5.0,
-          "url": "https://talkdesk.atlassian.net/browse/VS-2674",
-          "sprint": "260814 Kodaikanal"
-        }
-      ],
-      "in_window": true,
-      "cycle_label": "260731"
-    },
-    {
       "id": "TDI-15445|2026-07-19T22:59:01.766000-06:00",
       "key": "TDI-15445",
       "summary": "Callback Early media",
@@ -5633,6 +5538,41 @@
           "alloc_days": 5.0,
           "url": "https://talkdesk.atlassian.net/browse/VS-2675",
           "sprint": "260731 Kodaikanal"
+        }
+      ],
+      "in_window": true,
+      "cycle_label": "260731"
+    },
+    {
+      "id": "TDI-15447|2026-07-22T03:21:56.146000-06:00",
+      "key": "TDI-15447",
+      "summary": "Callback - Play custom message to the contact when the agent disconnects",
+      "status": "Ready to Plan",
+      "fix_versions": [
+        "FY27Q4"
+      ],
+      "assignee": "Puneet Kaushal",
+      "reporter": "S\u00e9rgio Grosso",
+      "product": "Studio IVR",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": null,
+      "tech_owner": "Suraj Korukonda",
+      "design_owner": "Hugo Frade",
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15447",
+      "exit_time": "2026-07-22T03:21:56.146000-06:00",
+      "entry_time": "2026-05-26T05:59:55.501000-06:00",
+      "duration_days": 56.89028524305555,
+      "alloc_days": 5.0,
+      "discovery_epics": [
+        {
+          "key": "VS-2674",
+          "summary": "Callback re-ring agent - Discovery",
+          "status": "Done",
+          "alloc_days": 5.0,
+          "url": "https://talkdesk.atlassian.net/browse/VS-2674",
+          "sprint": "260814 Kodaikanal"
         }
       ],
       "in_window": true,
@@ -5709,6 +5649,84 @@
       "cycle_label": "260731"
     },
     {
+      "id": "TDI-15434|2026-06-30T00:32:50.344000-06:00",
+      "key": "TDI-15434",
+      "summary": "Control Post Call Actions on Transfers",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q3"
+      ],
+      "assignee": "Sanchit Gusain",
+      "reporter": "S\u00e9rgio Grosso",
+      "product": "Studio IVR",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "260911",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15434",
+      "exit_time": "2026-06-30T00:32:50.344000-06:00",
+      "entry_time": "2026-06-04T21:16:34.347000-06:00",
+      "duration_days": 25.136296261574074,
+      "alloc_days": 10.0,
+      "discovery_epics": [
+        {
+          "key": "VS-2615",
+          "summary": "[VA]Control Post Call Actions on Transfers - Discovery",
+          "status": "Done",
+          "alloc_days": 10.0,
+          "url": "https://talkdesk.atlassian.net/browse/VS-2615",
+          "sprint": "260522 Kodaikanal, 260605 Kodaikanal, 260619 Kodaikanal"
+        }
+      ],
+      "in_window": true,
+      "cycle_label": "260731"
+    },
+    {
+      "id": "TDI-15951|2026-12-02T01:23:06.132000-07:00",
+      "key": "TDI-15951",
+      "summary": "US/CAN Emergency Call Lifecycle on the Voice Platform",
+      "status": "Ready to Plan",
+      "fix_versions": [
+        "FY28Q1"
+      ],
+      "assignee": "Santhosh Reddy Billa",
+      "reporter": "Sreekanth Narayanan",
+      "product": "Emergency Services",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceIntegrations",
+      "sprint": null,
+      "tech_owner": "Ganesh Raaja Natarajan",
+      "design_owner": "Hela Mylavarapu",
+      "milestone_date": "2026-11-30",
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15951",
+      "exit_time": "2026-12-02T01:23:06.132000-07:00",
+      "entry_time": "2026-08-10T08:08:28.833000-06:00",
+      "duration_days": 113.76015392361111,
+      "alloc_days": 9.0,
+      "discovery_epics": [
+        {
+          "key": "VPLAT-2665",
+          "summary": "(Discovery) US/CAN Emergency Call Lifecycle on the Voice Platform",
+          "status": "Done",
+          "alloc_days": 7.0,
+          "url": "https://talkdesk.atlassian.net/browse/VPLAT-2665",
+          "sprint": "261204 Gangtok 43"
+        },
+        {
+          "key": "NBR-14132",
+          "summary": "(Discovery) e911-api: Site emergency settings for US/CAN Emergency Call Lifecycle",
+          "status": "In Progress",
+          "alloc_days": 2.0,
+          "url": "https://talkdesk.atlassian.net/browse/NBR-14132",
+          "sprint": "Spill Overs / Paused, 261204 - PF"
+        }
+      ],
+      "in_window": true,
+      "cycle_label": "261204"
+    },
+    {
       "id": "TDI-15411|2026-06-03T10:37:17.042000-06:00",
       "key": "TDI-15411",
       "summary": "Automated mechanism to change outbound voice traffic of Twilio Numbers ",
@@ -5759,102 +5777,6 @@
       "discovery_epics": [],
       "in_window": false,
       "cycle_label": null
-    },
-    {
-      "id": "TDI-15434|2026-06-30T00:32:50.344000-06:00",
-      "key": "TDI-15434",
-      "summary": "Control Post Call Actions on Transfers",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q3"
-      ],
-      "assignee": "Sanchit Gusain",
-      "reporter": "S\u00e9rgio Grosso",
-      "product": "Studio IVR",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "260911",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15434",
-      "exit_time": "2026-06-30T00:32:50.344000-06:00",
-      "entry_time": "2026-06-04T21:16:34.347000-06:00",
-      "duration_days": 25.136296261574074,
-      "alloc_days": 10.0,
-      "discovery_epics": [
-        {
-          "key": "VS-2615",
-          "summary": "[VA]Control Post Call Actions on Transfers - Discovery",
-          "status": "Done",
-          "alloc_days": 10.0,
-          "url": "https://talkdesk.atlassian.net/browse/VS-2615",
-          "sprint": "260522 Kodaikanal, 260605 Kodaikanal, 260619 Kodaikanal"
-        }
-      ],
-      "in_window": true,
-      "cycle_label": "260731"
-    },
-    {
-      "id": "TDI-15409|2026-04-02T10:27:27.149000-06:00",
-      "key": "TDI-15409",
-      "summary": "[PF] Numbers NG Details: Product Assignment ",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q2"
-      ],
-      "assignee": "Shashank Prasad",
-      "reporter": "Hugo Roda",
-      "product": "Numbers",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "260619",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15409",
-      "exit_time": "2026-04-02T10:27:27.149000-06:00",
-      "entry_time": null,
-      "duration_days": null,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-15356|2026-11-27T04:24:04.304000-07:00",
-      "key": "TDI-15356",
-      "summary": "Integration w/ Yealink (headsets and USB phones) Call Controls",
-      "status": "Ready to Plan",
-      "fix_versions": [
-        "FY28Q1"
-      ],
-      "assignee": "Teresa Costa",
-      "reporter": "Ana Borges",
-      "product": "Conversations Voice Channel",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": null,
-      "tech_owner": "Snehal V",
-      "design_owner": "Jo\u00e3o Ribeiro Marques",
-      "milestone_date": "2026-12-04",
-      "url": "https://talkdesk.atlassian.net/browse/TDI-15356",
-      "exit_time": "2026-11-27T04:24:04.304000-07:00",
-      "entry_time": "2026-10-19T05:19:16.317000-06:00",
-      "duration_days": 39.00333318287037,
-      "alloc_days": 6.0,
-      "discovery_epics": [
-        {
-          "key": "VOICE-16452",
-          "summary": "Yealink Call Controls: Discovery",
-          "status": "Done",
-          "alloc_days": 6.0,
-          "url": "https://talkdesk.atlassian.net/browse/VOICE-16452",
-          "sprint": "261204 Convo Voice"
-        }
-      ],
-      "in_window": true,
-      "cycle_label": "261204"
     },
     {
       "id": "TDI-15450|2026-07-20T05:09:56.360000-06:00",
@@ -5927,6 +5849,102 @@
       "cycle_label": "260731"
     },
     {
+      "id": "TDI-15409|2026-04-02T10:27:27.149000-06:00",
+      "key": "TDI-15409",
+      "summary": "[PF] Numbers NG Details: Product Assignment ",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q2"
+      ],
+      "assignee": "Shashank Prasad",
+      "reporter": "Hugo Roda",
+      "product": "Numbers",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "260619",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15409",
+      "exit_time": "2026-04-02T10:27:27.149000-06:00",
+      "entry_time": null,
+      "duration_days": null,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-15453|2026-04-20T03:22:38.257000-06:00",
+      "key": "TDI-15453",
+      "summary": "VDI - Virtual Desktop Support - multi-provider support",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q2"
+      ],
+      "assignee": "Rachitha B R",
+      "reporter": "Andr\u00e9 Maia",
+      "product": "VDI Connect",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "260731, 260619, 260703",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15453",
+      "exit_time": "2026-04-20T03:22:38.257000-06:00",
+      "entry_time": null,
+      "duration_days": null,
+      "alloc_days": 15.0,
+      "discovery_epics": [
+        {
+          "key": "VS-2596",
+          "summary": "[Discovery] Selective Enablement of VDI apps for Elite (+) customers ",
+          "status": "Done",
+          "alloc_days": 15.0,
+          "url": "https://talkdesk.atlassian.net/browse/VS-2596",
+          "sprint": "260313 Kodaikanal, 260410 Kodaikanal, 260605 Kodaikanal"
+        }
+      ],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-15356|2026-11-27T04:24:04.304000-07:00",
+      "key": "TDI-15356",
+      "summary": "Integration w/ Yealink (headsets and USB phones) Call Controls",
+      "status": "Ready to Plan",
+      "fix_versions": [
+        "FY28Q1"
+      ],
+      "assignee": "Teresa Costa",
+      "reporter": "Ana Borges",
+      "product": "Conversations Voice Channel",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": null,
+      "tech_owner": "Snehal V",
+      "design_owner": "Jo\u00e3o Ribeiro Marques",
+      "milestone_date": "2026-12-04",
+      "url": "https://talkdesk.atlassian.net/browse/TDI-15356",
+      "exit_time": "2026-11-27T04:24:04.304000-07:00",
+      "entry_time": "2026-10-19T05:19:16.317000-06:00",
+      "duration_days": 39.00333318287037,
+      "alloc_days": 6.0,
+      "discovery_epics": [
+        {
+          "key": "VOICE-16452",
+          "summary": "Yealink Call Controls: Discovery",
+          "status": "Done",
+          "alloc_days": 6.0,
+          "url": "https://talkdesk.atlassian.net/browse/VOICE-16452",
+          "sprint": "261204 Convo Voice"
+        }
+      ],
+      "in_window": true,
+      "cycle_label": "261204"
+    },
+    {
       "id": "TDI-15293|2026-04-30T05:09:00.595000-06:00",
       "key": "TDI-15293",
       "summary": "[PF] Multi-provider Emergency Calls pages",
@@ -5988,6 +6006,67 @@
       "cycle_label": "260731"
     },
     {
+      "id": "TDI-14933|2026-02-27T08:29:28.422000-07:00",
+      "key": "TDI-14933",
+      "summary": "[PF] Fix code coverage metrics on SonarQube report",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q2"
+      ],
+      "assignee": "Hugo Roda",
+      "reporter": "Hugo Roda",
+      "product": null,
+      "tdi_category": "Technology",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "260522, 260605",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-14933",
+      "exit_time": "2026-02-27T08:29:28.422000-07:00",
+      "entry_time": "2026-02-16T10:44:46.201000-07:00",
+      "duration_days": 10.906044224537037,
+      "alloc_days": 2.5,
+      "discovery_epics": [
+        {
+          "key": "NBR-10097",
+          "summary": "(Discovery) Fix code coverage metrics on SonarQube report",
+          "status": "Done",
+          "alloc_days": 2.5,
+          "url": "https://talkdesk.atlassian.net/browse/NBR-10097",
+          "sprint": "260227 - PF"
+        }
+      ],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-14856|2026-02-11T04:22:49.364000-07:00",
+      "key": "TDI-14856",
+      "summary": "Conversation Orchestrator (SIP) - Bidirectional Audio with AI bots over SIP",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q1"
+      ],
+      "assignee": "Sreekanth Narayanan",
+      "reporter": "Sreekanth Narayanan",
+      "product": "Conversation Orchestrator",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "AI-SelfService Automation",
+      "sprint": "260424",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-14856",
+      "exit_time": "2026-02-11T04:22:49.364000-07:00",
+      "entry_time": null,
+      "duration_days": null,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
       "id": "TDI-15087|2026-04-28T04:43:38.307000-06:00",
       "key": "TDI-15087",
       "summary": "Default Country Code Handling - user level",
@@ -6032,32 +6111,6 @@
       "milestone_date": null,
       "url": "https://talkdesk.atlassian.net/browse/TDI-14734",
       "exit_time": "2026-02-08T12:25:23.130000-07:00",
-      "entry_time": null,
-      "duration_days": null,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-14856|2026-02-11T04:22:49.364000-07:00",
-      "key": "TDI-14856",
-      "summary": "Conversation Orchestrator (SIP) - Bidirectional Audio with AI bots over SIP",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q1"
-      ],
-      "assignee": "Sreekanth Narayanan",
-      "reporter": "Sreekanth Narayanan",
-      "product": "Conversation Orchestrator",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "AI-SelfService Automation",
-      "sprint": "260424",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-14856",
-      "exit_time": "2026-02-11T04:22:49.364000-07:00",
       "entry_time": null,
       "duration_days": null,
       "alloc_days": 0.0,
@@ -6114,41 +6167,6 @@
       "duration_days": 78.77074350694444,
       "alloc_days": 0.0,
       "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-14933|2026-02-27T08:29:28.422000-07:00",
-      "key": "TDI-14933",
-      "summary": "[PF] Fix code coverage metrics on SonarQube report",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q2"
-      ],
-      "assignee": "Hugo Roda",
-      "reporter": "Hugo Roda",
-      "product": null,
-      "tdi_category": "Technology",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "260522, 260605",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-14933",
-      "exit_time": "2026-02-27T08:29:28.422000-07:00",
-      "entry_time": "2026-02-16T10:44:46.201000-07:00",
-      "duration_days": 10.906044224537037,
-      "alloc_days": 2.5,
-      "discovery_epics": [
-        {
-          "key": "NBR-10097",
-          "summary": "(Discovery) Fix code coverage metrics on SonarQube report",
-          "status": "Done",
-          "alloc_days": 2.5,
-          "url": "https://talkdesk.atlassian.net/browse/NBR-10097",
-          "sprint": "260227 - PF"
-        }
-      ],
       "in_window": false,
       "cycle_label": null
     },
@@ -6210,32 +6228,6 @@
           "sprint": "260130 - Ragnarok"
         }
       ],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-14068|2026-02-13T09:23:24.982000-07:00",
-      "key": "TDI-14068",
-      "summary": "[IC] SIPREC Hold/Resume Support for any CC",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q1"
-      ],
-      "assignee": "Sreekanth Narayanan",
-      "reporter": "Pedro Moita",
-      "product": "Copilot",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "AI-Connections",
-      "sprint": "260327",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-14068",
-      "exit_time": "2026-02-13T09:23:24.982000-07:00",
-      "entry_time": "2026-01-07T10:51:20.010000-07:00",
-      "duration_days": 36.93894643518519,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
       "in_window": false,
       "cycle_label": null
     },
@@ -6344,6 +6336,32 @@
       "cycle_label": "261023"
     },
     {
+      "id": "TDI-14068|2026-02-13T09:23:24.982000-07:00",
+      "key": "TDI-14068",
+      "summary": "[IC] SIPREC Hold/Resume Support for any CC",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q1"
+      ],
+      "assignee": "Sreekanth Narayanan",
+      "reporter": "Pedro Moita",
+      "product": "Copilot",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "AI-Connections",
+      "sprint": "260327",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-14068",
+      "exit_time": "2026-02-13T09:23:24.982000-07:00",
+      "entry_time": "2026-01-07T10:51:20.010000-07:00",
+      "duration_days": 36.93894643518519,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
       "id": "TDI-14026|2026-08-24T00:39:45.039000-06:00",
       "key": "TDI-14026",
       "summary": "Explore Reporting VEV",
@@ -6406,6 +6424,32 @@
       "cycle_label": "260731"
     },
     {
+      "id": "TDI-13631|2026-02-07T04:54:54.536000-07:00",
+      "key": "TDI-13631",
+      "summary": "Outbound caller id dropdown - Conversations App",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q2"
+      ],
+      "assignee": "Ana Borges",
+      "reporter": "Ana Borges",
+      "product": "Conversations Voice Channel",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "260508",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-13631",
+      "exit_time": "2026-02-07T04:54:54.536000-07:00",
+      "entry_time": "2025-11-04T15:34:47.549000-07:00",
+      "duration_days": 94.5556364236111,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
       "id": "TDI-13570|2026-03-09T11:13:54.934000-06:00",
       "key": "TDI-13570",
       "summary": "[PF] SRE - Adopt App Manifest against our \"legacy\" Environments and Talkdesk Regions",
@@ -6441,26 +6485,26 @@
       "cycle_label": null
     },
     {
-      "id": "TDI-13559|2026-03-17T09:50:25.402000-06:00",
-      "key": "TDI-13559",
-      "summary": "Ad-Hoc Recording Mid-Call",
-      "status": "GA",
+      "id": "TDI-13428|2026-02-07T04:36:13.223000-07:00",
+      "key": "TDI-13428",
+      "summary": "[AV] Automatic Rollback with Metrics",
+      "status": "Cancelled",
       "fix_versions": [
-        "FY27Q2"
+        "FY27Q1"
       ],
-      "assignee": "Bruno Carreira",
-      "reporter": "Clare Lee",
-      "product": "Call Recording",
-      "tdi_category": "NPI 3 Incremental Customer Value",
+      "assignee": "Henrique Paulo",
+      "reporter": "Jos\u00e9 Miguel Guilherme",
+      "product": "Conversations Voice Channel",
+      "tdi_category": "Technology",
       "rd_product_area": "Comms-VoiceCore",
-      "sprint": "260508",
+      "sprint": null,
       "tech_owner": null,
       "design_owner": null,
       "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-13559",
-      "exit_time": "2026-03-17T09:50:25.402000-06:00",
-      "entry_time": "2025-12-09T08:47:47.371000-07:00",
-      "duration_days": 98.0018290625,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-13428",
+      "exit_time": "2026-02-07T04:36:13.223000-07:00",
+      "entry_time": null,
+      "duration_days": null,
       "alloc_days": 0.0,
       "discovery_epics": [],
       "in_window": false,
@@ -6493,58 +6537,6 @@
       "cycle_label": null
     },
     {
-      "id": "TDI-13428|2026-02-07T04:36:13.223000-07:00",
-      "key": "TDI-13428",
-      "summary": "[AV] Automatic Rollback with Metrics",
-      "status": "Cancelled",
-      "fix_versions": [
-        "FY27Q1"
-      ],
-      "assignee": "Henrique Paulo",
-      "reporter": "Jos\u00e9 Miguel Guilherme",
-      "product": "Conversations Voice Channel",
-      "tdi_category": "Technology",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": null,
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-13428",
-      "exit_time": "2026-02-07T04:36:13.223000-07:00",
-      "entry_time": null,
-      "duration_days": null,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-13631|2026-02-07T04:54:54.536000-07:00",
-      "key": "TDI-13631",
-      "summary": "Outbound caller id dropdown - Conversations App",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q2"
-      ],
-      "assignee": "Ana Borges",
-      "reporter": "Ana Borges",
-      "product": "Conversations Voice Channel",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "260508",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-13631",
-      "exit_time": "2026-02-07T04:54:54.536000-07:00",
-      "entry_time": "2025-11-04T15:34:47.549000-07:00",
-      "duration_days": 94.5556364236111,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
       "id": "TDI-13252|2025-11-24T06:12:31.741000-07:00",
       "key": "TDI-13252",
       "summary": "Dialpad free dialing - Call restrictions on Conversations App",
@@ -6565,32 +6557,6 @@
       "exit_time": "2025-11-24T06:12:31.741000-07:00",
       "entry_time": "2025-09-26T04:57:54.765000-06:00",
       "duration_days": 59.09348351851852,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-13242|2025-11-24T06:12:42.529000-07:00",
-      "key": "TDI-13242",
-      "summary": "Leverage Voice 2.0 API for call restrictions & number manipulations",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q2"
-      ],
-      "assignee": "Sri Harsha Sathyanarayana Honsogae",
-      "reporter": "Kaustubh Inamdar",
-      "product": "Voice Platform",
-      "tdi_category": "NPI 2 Major Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "260213",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-13242",
-      "exit_time": "2025-11-24T06:12:42.529000-07:00",
-      "entry_time": "2025-09-26T02:13:22.221000-06:00",
-      "duration_days": 59.20787393518519,
       "alloc_days": 0.0,
       "discovery_epics": [],
       "in_window": false,
@@ -6628,6 +6594,58 @@
           "sprint": "251219 - PF"
         }
       ],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-13559|2026-03-17T09:50:25.402000-06:00",
+      "key": "TDI-13559",
+      "summary": "Ad-Hoc Recording Mid-Call",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q2"
+      ],
+      "assignee": "Bruno Carreira",
+      "reporter": "Clare Lee",
+      "product": "Call Recording",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "260508",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-13559",
+      "exit_time": "2026-03-17T09:50:25.402000-06:00",
+      "entry_time": "2025-12-09T08:47:47.371000-07:00",
+      "duration_days": 98.0018290625,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-13242|2025-11-24T06:12:42.529000-07:00",
+      "key": "TDI-13242",
+      "summary": "Leverage Voice 2.0 API for call restrictions & number manipulations",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q2"
+      ],
+      "assignee": "Sri Harsha Sathyanarayana Honsogae",
+      "reporter": "Kaustubh Inamdar",
+      "product": "Voice Platform",
+      "tdi_category": "NPI 2 Major Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "260213",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-13242",
+      "exit_time": "2025-11-24T06:12:42.529000-07:00",
+      "entry_time": "2025-09-26T02:13:22.221000-06:00",
+      "duration_days": 59.20787393518519,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
       "in_window": false,
       "cycle_label": null
     },
@@ -6709,32 +6727,6 @@
       ],
       "in_window": true,
       "cycle_label": "260911"
-    },
-    {
-      "id": "TDI-12833|2025-08-27T09:22:51.810000-06:00",
-      "key": "TDI-12833",
-      "summary": "[PF] Adopt new STIG-compliant base images (non-FedRAMP)",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q1"
-      ],
-      "assignee": "Hugo Roda",
-      "reporter": "Filipe Carvalho",
-      "product": null,
-      "tdi_category": "Technology",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "260213",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-12833",
-      "exit_time": "2025-08-27T09:22:51.810000-06:00",
-      "entry_time": null,
-      "duration_days": null,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
     },
     {
       "id": "TDI-12993|2026-05-07T05:16:55.596000-06:00",
@@ -6833,6 +6825,58 @@
       "cycle_label": null
     },
     {
+      "id": "TDI-12833|2025-08-27T09:22:51.810000-06:00",
+      "key": "TDI-12833",
+      "summary": "[PF] Adopt new STIG-compliant base images (non-FedRAMP)",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q1"
+      ],
+      "assignee": "Hugo Roda",
+      "reporter": "Filipe Carvalho",
+      "product": null,
+      "tdi_category": "Technology",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "260213",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-12833",
+      "exit_time": "2025-08-27T09:22:51.810000-06:00",
+      "entry_time": null,
+      "duration_days": null,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-12633|2025-08-28T04:49:09.212000-06:00",
+      "key": "TDI-12633",
+      "summary": "[PF] Twilio Failover: Firedrill findings and issues",
+      "status": "GA",
+      "fix_versions": [
+        "FY26Q4"
+      ],
+      "assignee": "Hugo Roda",
+      "reporter": "Pedro Moita",
+      "product": null,
+      "tdi_category": "Technology",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "251205, 251219",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-12633",
+      "exit_time": "2025-08-28T04:49:09.212000-06:00",
+      "entry_time": "2025-08-11T07:48:16.125000-06:00",
+      "duration_days": 16.87561443287037,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
       "id": "TDI-12706|2025-09-18T07:38:22.194000-06:00",
       "key": "TDI-12706",
       "summary": "Supervisor Whisper Audio Notifications for Agents",
@@ -6868,26 +6912,26 @@
       "cycle_label": null
     },
     {
-      "id": "TDI-12633|2025-08-28T04:49:09.212000-06:00",
-      "key": "TDI-12633",
-      "summary": "[PF] Twilio Failover: Firedrill findings and issues",
+      "id": "TDI-12489|2025-07-14T07:39:06.231000-06:00",
+      "key": "TDI-12489",
+      "summary": "Infrastructure for Voice Evolution",
       "status": "GA",
       "fix_versions": [
-        "FY26Q4"
+        "FY27Q2"
       ],
-      "assignee": "Hugo Roda",
-      "reporter": "Pedro Moita",
+      "assignee": "Santhosh Reddy Billa",
+      "reporter": "Santhosh Reddy Billa",
       "product": null,
       "tdi_category": "Technology",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "251205, 251219",
+      "rd_product_area": "Comms-VoiceIntegrations",
+      "sprint": "251121",
       "tech_owner": null,
       "design_owner": null,
       "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-12633",
-      "exit_time": "2025-08-28T04:49:09.212000-06:00",
-      "entry_time": "2025-08-11T07:48:16.125000-06:00",
-      "duration_days": 16.87561443287037,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-12489",
+      "exit_time": "2025-07-14T07:39:06.231000-06:00",
+      "entry_time": null,
+      "duration_days": null,
       "alloc_days": 0.0,
       "discovery_epics": [],
       "in_window": false,
@@ -6946,58 +6990,6 @@
       "cycle_label": null
     },
     {
-      "id": "TDI-12484|2025-08-22T07:46:50.024000-06:00",
-      "key": "TDI-12484",
-      "summary": "[PF] Adopt new STIG-compliant base images (FedRAMP)",
-      "status": "GA",
-      "fix_versions": [
-        "FY26Q3"
-      ],
-      "assignee": "Hugo Roda",
-      "reporter": "Filipe Carvalho",
-      "product": null,
-      "tdi_category": "Technology",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "250912",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-12484",
-      "exit_time": "2025-08-22T07:46:50.024000-06:00",
-      "entry_time": "2025-08-11T07:31:52.753000-06:00",
-      "duration_days": 11.010385081018518,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-12489|2025-07-14T07:39:06.231000-06:00",
-      "key": "TDI-12489",
-      "summary": "Infrastructure for Voice Evolution",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q2"
-      ],
-      "assignee": "Santhosh Reddy Billa",
-      "reporter": "Santhosh Reddy Billa",
-      "product": null,
-      "tdi_category": "Technology",
-      "rd_product_area": "Comms-VoiceIntegrations",
-      "sprint": "251121",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-12489",
-      "exit_time": "2025-07-14T07:39:06.231000-06:00",
-      "entry_time": null,
-      "duration_days": null,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
       "id": "TDI-12486|2025-08-28T04:43:33.524000-06:00",
       "key": "TDI-12486",
       "summary": "[PF] Adopt Pod Identity on Meza apps",
@@ -7018,6 +7010,32 @@
       "exit_time": "2025-08-28T04:43:33.524000-06:00",
       "entry_time": "2025-08-27T09:24:39.844000-06:00",
       "duration_days": 0.8047879629629628,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-12484|2025-08-22T07:46:50.024000-06:00",
+      "key": "TDI-12484",
+      "summary": "[PF] Adopt new STIG-compliant base images (FedRAMP)",
+      "status": "GA",
+      "fix_versions": [
+        "FY26Q3"
+      ],
+      "assignee": "Hugo Roda",
+      "reporter": "Filipe Carvalho",
+      "product": null,
+      "tdi_category": "Technology",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "250912",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-12484",
+      "exit_time": "2025-08-22T07:46:50.024000-06:00",
+      "entry_time": "2025-08-11T07:31:52.753000-06:00",
+      "duration_days": 11.010385081018518,
       "alloc_days": 0.0,
       "discovery_epics": [],
       "in_window": false,
@@ -7076,6 +7094,32 @@
       "cycle_label": null
     },
     {
+      "id": "TDI-12425|2026-02-07T04:14:59.657000-07:00",
+      "key": "TDI-12425",
+      "summary": "Remove ACW after Agent Leg Termination and exclude from Calls Report",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q1"
+      ],
+      "assignee": "Pedro Martins",
+      "reporter": "Norman Wang",
+      "product": "Advanced Dialer",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Apps-Outbound Engagement",
+      "sprint": "260313",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-12425",
+      "exit_time": "2026-02-07T04:14:59.657000-07:00",
+      "entry_time": "2025-11-12T06:42:30.708000-07:00",
+      "duration_days": 86.8975572800926,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
       "id": "TDI-12354|2026-02-18T02:48:49.914000-07:00",
       "key": "TDI-12354",
       "summary": "Conversations - Queues Adoption",
@@ -7115,128 +7159,6 @@
           "sprint": "260227 Kodaikanal, 260313 Kodaikanal, 260410 Kodaikanal"
         }
       ],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-12425|2026-02-07T04:14:59.657000-07:00",
-      "key": "TDI-12425",
-      "summary": "Remove ACW after Agent Leg Termination and exclude from Calls Report",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q1"
-      ],
-      "assignee": "Pedro Martins",
-      "reporter": "Norman Wang",
-      "product": "Advanced Dialer",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Apps-Outbound Engagement",
-      "sprint": "260313",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-12425",
-      "exit_time": "2026-02-07T04:14:59.657000-07:00",
-      "entry_time": "2025-11-12T06:42:30.708000-07:00",
-      "duration_days": 86.8975572800926,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-12194|2025-09-15T21:32:20.510000-06:00",
-      "key": "TDI-12194",
-      "summary": "Seat Manager for MS Teams Integration",
-      "status": "GA",
-      "fix_versions": [
-        "FY26Q4"
-      ],
-      "assignee": "Nishant Nandan",
-      "reporter": "Nishant Nandan",
-      "product": "Connector - MS Teams",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceIntegrations",
-      "sprint": "260102",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-12194",
-      "exit_time": "2025-09-15T21:32:20.510000-06:00",
-      "entry_time": null,
-      "duration_days": null,
-      "alloc_days": 15.0,
-      "discovery_epics": [
-        {
-          "key": "UNDIR-4821",
-          "summary": "Discovery - Support billing/seat manager for MS Teams",
-          "status": "Done",
-          "alloc_days": 15.0,
-          "url": "https://talkdesk.atlassian.net/browse/UNDIR-4821",
-          "sprint": "251121 Shimla"
-        }
-      ],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-12187|2026-01-29T07:32:48.724000-07:00",
-      "key": "TDI-12187",
-      "summary": "[PF] Adopt team-based access control in Numbers (Phase 1 - Discovery + Foundations + Scope in Roles and Permission)",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q1"
-      ],
-      "assignee": "Shashank Prasad",
-      "reporter": "Vera Trindade",
-      "product": "Numbers",
-      "tdi_category": "NPI 2 Major Customer Value",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "260227",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-12187",
-      "exit_time": "2026-01-29T07:32:48.724000-07:00",
-      "entry_time": "2025-10-30T03:44:55.205000-06:00",
-      "duration_days": 91.19992498842593,
-      "alloc_days": 20.0,
-      "discovery_epics": [
-        {
-          "key": "NBR-9030",
-          "summary": "(Discovery) Adopt team-based access control in Numbers",
-          "status": "Done",
-          "alloc_days": 20.0,
-          "url": "https://talkdesk.atlassian.net/browse/NBR-9030",
-          "sprint": "260213 - PF, 260227 - PF"
-        }
-      ],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-12212|2025-09-22T07:52:17.586000-06:00",
-      "key": "TDI-12212",
-      "summary": "[PF] Twilio Failover: Enhance procedure to do failover by cohorts",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q1"
-      ],
-      "assignee": "Hugo Roda",
-      "reporter": "Pedro Moita",
-      "product": null,
-      "tdi_category": "Technology",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "260424",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-12212",
-      "exit_time": "2025-09-22T07:52:17.586000-06:00",
-      "entry_time": "2025-09-22T04:28:41.614000-06:00",
-      "duration_days": 0.14138856481481482,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
       "in_window": false,
       "cycle_label": null
     },
@@ -7302,6 +7224,102 @@
       "cycle_label": null
     },
     {
+      "id": "TDI-12187|2026-01-29T07:32:48.724000-07:00",
+      "key": "TDI-12187",
+      "summary": "[PF] Adopt team-based access control in Numbers (Phase 1 - Discovery + Foundations + Scope in Roles and Permission)",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q1"
+      ],
+      "assignee": "Shashank Prasad",
+      "reporter": "Vera Trindade",
+      "product": "Numbers",
+      "tdi_category": "NPI 2 Major Customer Value",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "260227",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-12187",
+      "exit_time": "2026-01-29T07:32:48.724000-07:00",
+      "entry_time": "2025-10-30T03:44:55.205000-06:00",
+      "duration_days": 91.19992498842593,
+      "alloc_days": 20.0,
+      "discovery_epics": [
+        {
+          "key": "NBR-9030",
+          "summary": "(Discovery) Adopt team-based access control in Numbers",
+          "status": "Done",
+          "alloc_days": 20.0,
+          "url": "https://talkdesk.atlassian.net/browse/NBR-9030",
+          "sprint": "260213 - PF, 260227 - PF"
+        }
+      ],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-12194|2025-09-15T21:32:20.510000-06:00",
+      "key": "TDI-12194",
+      "summary": "Seat Manager for MS Teams Integration",
+      "status": "GA",
+      "fix_versions": [
+        "FY26Q4"
+      ],
+      "assignee": "Nishant Nandan",
+      "reporter": "Nishant Nandan",
+      "product": "Connector - MS Teams",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceIntegrations",
+      "sprint": "260102",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-12194",
+      "exit_time": "2025-09-15T21:32:20.510000-06:00",
+      "entry_time": null,
+      "duration_days": null,
+      "alloc_days": 15.0,
+      "discovery_epics": [
+        {
+          "key": "UNDIR-4821",
+          "summary": "Discovery - Support billing/seat manager for MS Teams",
+          "status": "Done",
+          "alloc_days": 15.0,
+          "url": "https://talkdesk.atlassian.net/browse/UNDIR-4821",
+          "sprint": "251121 Shimla"
+        }
+      ],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-12212|2025-09-22T07:52:17.586000-06:00",
+      "key": "TDI-12212",
+      "summary": "[PF] Twilio Failover: Enhance procedure to do failover by cohorts",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q1"
+      ],
+      "assignee": "Hugo Roda",
+      "reporter": "Pedro Moita",
+      "product": null,
+      "tdi_category": "Technology",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "260424",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-12212",
+      "exit_time": "2025-09-22T07:52:17.586000-06:00",
+      "entry_time": "2025-09-22T04:28:41.614000-06:00",
+      "duration_days": 0.14138856481481482,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
       "id": "TDI-11991|2025-05-27T11:55:00.417000-06:00",
       "key": "TDI-11991",
       "summary": "[Engineering] Migrate warm transfers to Agent from Central",
@@ -7320,6 +7338,32 @@
       "milestone_date": null,
       "url": "https://talkdesk.atlassian.net/browse/TDI-11991",
       "exit_time": "2025-05-27T11:55:00.417000-06:00",
+      "entry_time": null,
+      "duration_days": null,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-11952|2025-07-11T08:20:14.986000-06:00",
+      "key": "TDI-11952",
+      "summary": "[IC] CXA Standalone - Copilot xConnect 5 rollout",
+      "status": "GA",
+      "fix_versions": [
+        "FY26Q4"
+      ],
+      "assignee": "Pedro Moita",
+      "reporter": "Pedro Moita",
+      "product": null,
+      "tdi_category": "NPI 1 Strategic",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "260116",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-11952",
+      "exit_time": "2025-07-11T08:20:14.986000-06:00",
       "entry_time": null,
       "duration_days": null,
       "alloc_days": 0.0,
@@ -7348,32 +7392,6 @@
       "exit_time": "2025-11-24T07:07:59.432000-07:00",
       "entry_time": "2025-05-20T11:10:19.689000-06:00",
       "duration_days": 187.8733766550926,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-11952|2025-07-11T08:20:14.986000-06:00",
-      "key": "TDI-11952",
-      "summary": "[IC] CXA Standalone - Copilot xConnect 5 rollout",
-      "status": "GA",
-      "fix_versions": [
-        "FY26Q4"
-      ],
-      "assignee": "Pedro Moita",
-      "reporter": "Pedro Moita",
-      "product": null,
-      "tdi_category": "NPI 1 Strategic",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "260116",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-11952",
-      "exit_time": "2025-07-11T08:20:14.986000-06:00",
-      "entry_time": null,
-      "duration_days": null,
       "alloc_days": 0.0,
       "discovery_epics": [],
       "in_window": false,
@@ -7432,39 +7450,30 @@
       "cycle_label": null
     },
     {
-      "id": "TDI-11745|2026-02-24T09:36:24.579000-07:00",
-      "key": "TDI-11745",
-      "summary": "[PF] E911 Compliance Report in Explore",
-      "status": "GA",
+      "id": "TDI-11534|2026-12-03T08:01:34.753000-07:00",
+      "key": "TDI-11534",
+      "summary": "Trigger automations on inbound call starts ringing",
+      "status": "Ready to Plan",
       "fix_versions": [
-        "FY27Q2"
+        "FY28Q1"
       ],
-      "assignee": "Shashank Prasad",
-      "reporter": "Kaustubh Inamdar",
-      "product": "Emergency Services",
+      "assignee": "Lu\u00eds Silva",
+      "reporter": "Andr\u00e9 Maia",
+      "product": "Voice Platform",
       "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "260522, 260605, 260424",
-      "tech_owner": null,
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": null,
+      "tech_owner": "Bruno Carreira",
       "design_owner": null,
       "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-11745",
-      "exit_time": "2026-02-24T09:36:24.579000-07:00",
-      "entry_time": "2025-06-02T06:26:41.992000-06:00",
-      "duration_days": 267.1734095717593,
-      "alloc_days": 15.0,
-      "discovery_epics": [
-        {
-          "key": "NBR-8536",
-          "summary": "(Discovery) Create E911 Compliance Report in Explore",
-          "status": "Done",
-          "alloc_days": 15.0,
-          "url": "https://talkdesk.atlassian.net/browse/NBR-8536",
-          "sprint": "260227 - PF"
-        }
-      ],
-      "in_window": false,
-      "cycle_label": null
+      "url": "https://talkdesk.atlassian.net/browse/TDI-11534",
+      "exit_time": "2026-12-03T08:01:34.753000-07:00",
+      "entry_time": "2026-12-02T07:41:17.930000-07:00",
+      "duration_days": 1.014083599537037,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": true,
+      "cycle_label": "261204"
     },
     {
       "id": "TDI-11505|2025-08-27T03:35:04.603000-06:00",
@@ -7500,32 +7509,6 @@
       ],
       "in_window": false,
       "cycle_label": null
-    },
-    {
-      "id": "TDI-11534|2026-12-03T08:01:34.753000-07:00",
-      "key": "TDI-11534",
-      "summary": "Trigger automations on inbound call starts ringing",
-      "status": "Ready to Plan",
-      "fix_versions": [
-        "FY28Q1"
-      ],
-      "assignee": "Lu\u00eds Silva",
-      "reporter": "Andr\u00e9 Maia",
-      "product": "Voice Platform",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": null,
-      "tech_owner": "Bruno Carreira",
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-11534",
-      "exit_time": "2026-12-03T08:01:34.753000-07:00",
-      "entry_time": "2026-12-02T07:41:17.930000-07:00",
-      "duration_days": 1.014083599537037,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": true,
-      "cycle_label": "261204"
     },
     {
       "id": "TDI-11469|2025-05-28T02:06:47.266000-06:00",
@@ -7576,6 +7559,41 @@
       "duration_days": 0.01657996527777778,
       "alloc_days": 0.0,
       "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-11745|2026-02-24T09:36:24.579000-07:00",
+      "key": "TDI-11745",
+      "summary": "[PF] E911 Compliance Report in Explore",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q2"
+      ],
+      "assignee": "Shashank Prasad",
+      "reporter": "Kaustubh Inamdar",
+      "product": "Emergency Services",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "260522, 260605, 260424",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-11745",
+      "exit_time": "2026-02-24T09:36:24.579000-07:00",
+      "entry_time": "2025-06-02T06:26:41.992000-06:00",
+      "duration_days": 267.1734095717593,
+      "alloc_days": 15.0,
+      "discovery_epics": [
+        {
+          "key": "NBR-8536",
+          "summary": "(Discovery) Create E911 Compliance Report in Explore",
+          "status": "Done",
+          "alloc_days": 15.0,
+          "url": "https://talkdesk.atlassian.net/browse/NBR-8536",
+          "sprint": "260227 - PF"
+        }
+      ],
       "in_window": false,
       "cycle_label": null
     },
@@ -7701,32 +7719,6 @@
       "cycle_label": null
     },
     {
-      "id": "TDI-10476|2024-12-18T02:55:58.050000-07:00",
-      "key": "TDI-10476",
-      "summary": "Wrap-up Settings: Looker",
-      "status": "GA",
-      "fix_versions": [
-        "FY26Q1"
-      ],
-      "assignee": "Cheng Li",
-      "reporter": "Ana Borges",
-      "product": "Conversations Voice Channel",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "250425, 250509",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-10476",
-      "exit_time": "2024-12-18T02:55:58.050000-07:00",
-      "entry_time": "2024-11-18T03:30:38.213000-07:00",
-      "duration_days": 29.97592403935185,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
       "id": "TDI-10556|2025-07-11T08:20:02.442000-06:00",
       "key": "TDI-10556",
       "summary": "[PF] - Monitoring & Observability Maturity Level 1: Monitoring (Phase 1)",
@@ -7753,139 +7745,26 @@
       "cycle_label": null
     },
     {
-      "id": "TDI-10860|2025-02-19T11:44:08.437000-07:00",
-      "key": "TDI-10860",
-      "summary": "Regional Cloud [UK] [Deployment] [6] - Comms",
-      "status": "GA",
-      "fix_versions": [
-        "FY26Q2"
-      ],
-      "assignee": "Pedro Santos",
-      "reporter": "Ines Santos",
-      "product": null,
-      "tdi_category": "Technology",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "250718",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-10860",
-      "exit_time": "2025-02-19T11:44:08.437000-07:00",
-      "entry_time": null,
-      "duration_days": null,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-10984|2026-10-15T04:32:53.848000-06:00",
-      "key": "TDI-10984",
-      "summary": "FedRAMP - phone-info deprecated: carriers executor (CIS) live",
-      "status": "Ready to Plan",
-      "fix_versions": [
-        "FY28Q1"
-      ],
-      "assignee": "Hugo Roda",
-      "reporter": "Shashank Prasad",
-      "product": "Numbers",
-      "tdi_category": "Technology",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "270129",
-      "tech_owner": "Jo\u00e3o Pires",
-      "design_owner": null,
-      "milestone_date": "2026-10-16",
-      "url": "https://talkdesk.atlassian.net/browse/TDI-10984",
-      "exit_time": "2026-10-15T04:32:53.848000-06:00",
-      "entry_time": "2026-09-03T00:44:49.039000-06:00",
-      "duration_days": 42.15838899305555,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": true,
-      "cycle_label": "261023"
-    },
-    {
-      "id": "TDI-10366|2024-12-05T05:21:53.411000-07:00",
-      "key": "TDI-10366",
-      "summary": "UUI SIP Header on Outbound calls from Studio",
-      "status": "Available",
-      "fix_versions": [
-        "FY25 Q4"
-      ],
-      "assignee": "Andr\u00e9 Silva",
-      "reporter": "Andr\u00e9 Silva",
-      "product": "Voice Platform",
-      "tdi_category": "Product",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "250131",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-10366",
-      "exit_time": "2024-12-05T05:21:53.411000-07:00",
-      "entry_time": "2024-11-06T04:23:56.355000-07:00",
-      "duration_days": 29.040243703703702,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-10363|2026-05-08T08:37:03.655000-06:00",
-      "key": "TDI-10363",
-      "summary": "[VA] Assignment and Dial Support in API Triggered Studio Flows",
-      "status": "GA",
-      "fix_versions": [
-        "FY27Q2"
-      ],
-      "assignee": "Suraj Korukonda",
-      "reporter": "S\u00e9rgio Grosso",
-      "product": "Studio IVR",
-      "tdi_category": "NPI 3 Incremental Customer Value",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "260619",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-10363",
-      "exit_time": "2026-05-08T08:37:03.655000-06:00",
-      "entry_time": "2026-04-22T04:03:21.470000-06:00",
-      "duration_days": 16.19007158564815,
-      "alloc_days": 7.5,
-      "discovery_epics": [
-        {
-          "key": "VS-2606",
-          "summary": "Assignment and Dial Support in API Triggered Studio Flows - Discovery",
-          "status": "Done",
-          "alloc_days": 7.5,
-          "url": "https://talkdesk.atlassian.net/browse/VS-2606",
-          "sprint": "260619  Kodaikanal, 260605 Kodaikanal, 260619 Kodaikanal, 260522 Kodaikanal, 260508 Kodaikanal"
-        }
-      ],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-10295|2025-02-28T03:21:05.880000-07:00",
-      "key": "TDI-10295",
-      "summary": "GitHub actions adoption for ccaas-api (main-scheduler) cronjobs",
+      "id": "TDI-10476|2024-12-18T02:55:58.050000-07:00",
+      "key": "TDI-10476",
+      "summary": "Wrap-up Settings: Looker",
       "status": "GA",
       "fix_versions": [
         "FY26Q1"
       ],
-      "assignee": "Jos\u00e9 Miguel Guilherme",
-      "reporter": "Henrique Paulo",
+      "assignee": "Cheng Li",
+      "reporter": "Ana Borges",
       "product": "Conversations Voice Channel",
-      "tdi_category": "Technology",
+      "tdi_category": "NPI 3 Incremental Customer Value",
       "rd_product_area": "Comms-VoiceCore",
-      "sprint": "250425",
+      "sprint": "250425, 250509",
       "tech_owner": null,
       "design_owner": null,
       "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-10295",
-      "exit_time": "2025-02-28T03:21:05.880000-07:00",
-      "entry_time": "2024-10-30T07:02:56.236000-06:00",
-      "duration_days": 120.88761162037036,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-10476",
+      "exit_time": "2024-12-18T02:55:58.050000-07:00",
+      "entry_time": "2024-11-18T03:30:38.213000-07:00",
+      "duration_days": 29.97592403935185,
       "alloc_days": 0.0,
       "discovery_epics": [],
       "in_window": false,
@@ -7927,6 +7806,119 @@
       "cycle_label": "261204"
     },
     {
+      "id": "TDI-10860|2025-02-19T11:44:08.437000-07:00",
+      "key": "TDI-10860",
+      "summary": "Regional Cloud [UK] [Deployment] [6] - Comms",
+      "status": "GA",
+      "fix_versions": [
+        "FY26Q2"
+      ],
+      "assignee": "Pedro Santos",
+      "reporter": "Ines Santos",
+      "product": null,
+      "tdi_category": "Technology",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "250718",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-10860",
+      "exit_time": "2025-02-19T11:44:08.437000-07:00",
+      "entry_time": null,
+      "duration_days": null,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-10295|2025-02-28T03:21:05.880000-07:00",
+      "key": "TDI-10295",
+      "summary": "GitHub actions adoption for ccaas-api (main-scheduler) cronjobs",
+      "status": "GA",
+      "fix_versions": [
+        "FY26Q1"
+      ],
+      "assignee": "Jos\u00e9 Miguel Guilherme",
+      "reporter": "Henrique Paulo",
+      "product": "Conversations Voice Channel",
+      "tdi_category": "Technology",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "250425",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-10295",
+      "exit_time": "2025-02-28T03:21:05.880000-07:00",
+      "entry_time": "2024-10-30T07:02:56.236000-06:00",
+      "duration_days": 120.88761162037036,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-10984|2026-10-15T04:32:53.848000-06:00",
+      "key": "TDI-10984",
+      "summary": "FedRAMP - phone-info deprecated: carriers executor (CIS) live",
+      "status": "Ready to Plan",
+      "fix_versions": [
+        "FY28Q1"
+      ],
+      "assignee": "Hugo Roda",
+      "reporter": "Shashank Prasad",
+      "product": "Numbers",
+      "tdi_category": "Technology",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "270129",
+      "tech_owner": "Jo\u00e3o Pires",
+      "design_owner": null,
+      "milestone_date": "2026-10-16",
+      "url": "https://talkdesk.atlassian.net/browse/TDI-10984",
+      "exit_time": "2026-10-15T04:32:53.848000-06:00",
+      "entry_time": "2026-09-03T00:44:49.039000-06:00",
+      "duration_days": 42.15838899305555,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": true,
+      "cycle_label": "261023"
+    },
+    {
+      "id": "TDI-10363|2026-05-08T08:37:03.655000-06:00",
+      "key": "TDI-10363",
+      "summary": "[VA] Assignment and Dial Support in API Triggered Studio Flows",
+      "status": "GA",
+      "fix_versions": [
+        "FY27Q2"
+      ],
+      "assignee": "Suraj Korukonda",
+      "reporter": "S\u00e9rgio Grosso",
+      "product": "Studio IVR",
+      "tdi_category": "NPI 3 Incremental Customer Value",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "260619",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-10363",
+      "exit_time": "2026-05-08T08:37:03.655000-06:00",
+      "entry_time": "2026-04-22T04:03:21.470000-06:00",
+      "duration_days": 16.19007158564815,
+      "alloc_days": 7.5,
+      "discovery_epics": [
+        {
+          "key": "VS-2606",
+          "summary": "Assignment and Dial Support in API Triggered Studio Flows - Discovery",
+          "status": "Done",
+          "alloc_days": 7.5,
+          "url": "https://talkdesk.atlassian.net/browse/VS-2606",
+          "sprint": "260619  Kodaikanal, 260605 Kodaikanal, 260619 Kodaikanal, 260522 Kodaikanal, 260508 Kodaikanal"
+        }
+      ],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
       "id": "TDI-9944|2025-04-07T08:58:55.845000-06:00",
       "key": "TDI-9944",
       "summary": "Multiple ring groups on EWT",
@@ -7958,6 +7950,32 @@
           "sprint": null
         }
       ],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-10366|2024-12-05T05:21:53.411000-07:00",
+      "key": "TDI-10366",
+      "summary": "UUI SIP Header on Outbound calls from Studio",
+      "status": "Available",
+      "fix_versions": [
+        "FY25 Q4"
+      ],
+      "assignee": "Andr\u00e9 Silva",
+      "reporter": "Andr\u00e9 Silva",
+      "product": "Voice Platform",
+      "tdi_category": "Product",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "250131",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-10366",
+      "exit_time": "2024-12-05T05:21:53.411000-07:00",
+      "entry_time": "2024-11-06T04:23:56.355000-07:00",
+      "duration_days": 29.040243703703702,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
       "in_window": false,
       "cycle_label": null
     },
@@ -8023,37 +8041,28 @@
       "cycle_label": null
     },
     {
-      "id": "TDI-9301|2025-03-06T12:44:00.582000-07:00",
-      "key": "TDI-9301",
-      "summary": "Stop recording Contact person while call is on hold",
+      "id": "TDI-9321|2024-11-26T03:12:17.264000-07:00",
+      "key": "TDI-9321",
+      "summary": "Twilio multi-region migration of the base",
       "status": "GA",
       "fix_versions": [
-        "FY26Q2"
+        "FY26Q1"
       ],
-      "assignee": "Clare Lee",
-      "reporter": "Andr\u00e9 Silva",
+      "assignee": "Jeff Hiltz",
+      "reporter": "Jeff Hiltz",
       "product": "Voice Platform",
       "tdi_category": "NPI 2 Major Customer Value",
       "rd_product_area": "Comms-VoiceCore",
-      "sprint": "250509",
+      "sprint": "250314",
       "tech_owner": null,
       "design_owner": null,
       "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-9301",
-      "exit_time": "2025-03-06T12:44:00.582000-07:00",
-      "entry_time": "2025-01-06T08:15:02.956000-07:00",
-      "duration_days": 59.1867780787037,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-9321",
+      "exit_time": "2024-11-26T03:12:17.264000-07:00",
+      "entry_time": "2024-10-29T09:58:02.090000-06:00",
+      "duration_days": 27.759897847222224,
       "alloc_days": 0.0,
-      "discovery_epics": [
-        {
-          "key": "VCI-3188",
-          "summary": "[VCI]\u00a0Stop recording Contact person while call is on hold - Discovery",
-          "status": "Done",
-          "alloc_days": 0.0,
-          "url": "https://talkdesk.atlassian.net/browse/VCI-3188",
-          "sprint": null
-        }
-      ],
+      "discovery_epics": [],
       "in_window": false,
       "cycle_label": null
     },
@@ -8101,28 +8110,37 @@
       "cycle_label": null
     },
     {
-      "id": "TDI-9321|2024-11-26T03:12:17.264000-07:00",
-      "key": "TDI-9321",
-      "summary": "Twilio multi-region migration of the base",
+      "id": "TDI-9301|2025-03-06T12:44:00.582000-07:00",
+      "key": "TDI-9301",
+      "summary": "Stop recording Contact person while call is on hold",
       "status": "GA",
       "fix_versions": [
-        "FY26Q1"
+        "FY26Q2"
       ],
-      "assignee": "Jeff Hiltz",
-      "reporter": "Jeff Hiltz",
+      "assignee": "Clare Lee",
+      "reporter": "Andr\u00e9 Silva",
       "product": "Voice Platform",
       "tdi_category": "NPI 2 Major Customer Value",
       "rd_product_area": "Comms-VoiceCore",
-      "sprint": "250314",
+      "sprint": "250509",
       "tech_owner": null,
       "design_owner": null,
       "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-9321",
-      "exit_time": "2024-11-26T03:12:17.264000-07:00",
-      "entry_time": "2024-10-29T09:58:02.090000-06:00",
-      "duration_days": 27.759897847222224,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-9301",
+      "exit_time": "2025-03-06T12:44:00.582000-07:00",
+      "entry_time": "2025-01-06T08:15:02.956000-07:00",
+      "duration_days": 59.1867780787037,
       "alloc_days": 0.0,
-      "discovery_epics": [],
+      "discovery_epics": [
+        {
+          "key": "VCI-3188",
+          "summary": "[VCI]\u00a0Stop recording Contact person while call is on hold - Discovery",
+          "status": "Done",
+          "alloc_days": 0.0,
+          "url": "https://talkdesk.atlassian.net/browse/VCI-3188",
+          "sprint": null
+        }
+      ],
       "in_window": false,
       "cycle_label": null
     },
@@ -8265,6 +8283,32 @@
       "cycle_label": null
     },
     {
+      "id": "TDI-8970|2024-12-18T02:55:31.269000-07:00",
+      "key": "TDI-8970",
+      "summary": "Wrap-up Settings: Bulk Actions",
+      "status": "GA",
+      "fix_versions": [
+        "FY26Q1"
+      ],
+      "assignee": "Cheng Li",
+      "reporter": "Ana Borges",
+      "product": "Conversations Voice Channel",
+      "tdi_category": "Product",
+      "rd_product_area": "Comms-VoiceCore",
+      "sprint": "250314",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-8970",
+      "exit_time": "2024-12-18T02:55:31.269000-07:00",
+      "entry_time": "2024-06-11T04:08:42.702000-06:00",
+      "duration_days": 189.99083989583332,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
       "id": "TDI-9068|2025-06-02T07:40:54.287000-06:00",
       "key": "TDI-9068",
       "summary": "Omnissa VDI Support for Conversations App",
@@ -8296,32 +8340,6 @@
           "sprint": "250509 Kodaikanal, 250606 Kodaikanal"
         }
       ],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
-      "id": "TDI-8970|2024-12-18T02:55:31.269000-07:00",
-      "key": "TDI-8970",
-      "summary": "Wrap-up Settings: Bulk Actions",
-      "status": "GA",
-      "fix_versions": [
-        "FY26Q1"
-      ],
-      "assignee": "Cheng Li",
-      "reporter": "Ana Borges",
-      "product": "Conversations Voice Channel",
-      "tdi_category": "Product",
-      "rd_product_area": "Comms-VoiceCore",
-      "sprint": "250314",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-8970",
-      "exit_time": "2024-12-18T02:55:31.269000-07:00",
-      "entry_time": "2024-06-11T04:08:42.702000-06:00",
-      "duration_days": 189.99083989583332,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
       "in_window": false,
       "cycle_label": null
     },
@@ -8472,32 +8490,6 @@
       "cycle_label": null
     },
     {
-      "id": "TDI-7846|2025-01-15T09:42:35.417000-07:00",
-      "key": "TDI-7846",
-      "summary": "New Numbers UI - add Dedicated Lines information",
-      "status": "GA",
-      "fix_versions": [
-        "FY26Q1"
-      ],
-      "assignee": "Pedro Moita",
-      "reporter": "Kaustubh Inamdar",
-      "product": "Numbers",
-      "tdi_category": "NPI 4 Simple UI/Fix",
-      "rd_product_area": "Comms-GCN",
-      "sprint": "250425, 250509",
-      "tech_owner": null,
-      "design_owner": null,
-      "milestone_date": null,
-      "url": "https://talkdesk.atlassian.net/browse/TDI-7846",
-      "exit_time": "2025-01-15T09:42:35.417000-07:00",
-      "entry_time": "2024-06-10T08:05:25.177000-06:00",
-      "duration_days": 219.10914629629627,
-      "alloc_days": 0.0,
-      "discovery_epics": [],
-      "in_window": false,
-      "cycle_label": null
-    },
-    {
       "id": "TDI-7844|2025-01-15T09:43:18.126000-07:00",
       "key": "TDI-7844",
       "summary": "[PF] New Numbers UI - rollout to existing accounts",
@@ -8518,6 +8510,32 @@
       "exit_time": "2025-01-15T09:43:18.126000-07:00",
       "entry_time": "2024-06-10T08:07:51.817000-06:00",
       "duration_days": 219.10794339120372,
+      "alloc_days": 0.0,
+      "discovery_epics": [],
+      "in_window": false,
+      "cycle_label": null
+    },
+    {
+      "id": "TDI-7846|2025-01-15T09:42:35.417000-07:00",
+      "key": "TDI-7846",
+      "summary": "New Numbers UI - add Dedicated Lines information",
+      "status": "GA",
+      "fix_versions": [
+        "FY26Q1"
+      ],
+      "assignee": "Pedro Moita",
+      "reporter": "Kaustubh Inamdar",
+      "product": "Numbers",
+      "tdi_category": "NPI 4 Simple UI/Fix",
+      "rd_product_area": "Comms-GCN",
+      "sprint": "250425, 250509",
+      "tech_owner": null,
+      "design_owner": null,
+      "milestone_date": null,
+      "url": "https://talkdesk.atlassian.net/browse/TDI-7846",
+      "exit_time": "2025-01-15T09:42:35.417000-07:00",
+      "entry_time": "2024-06-10T08:05:25.177000-06:00",
+      "duration_days": 219.10914629629627,
       "alloc_days": 0.0,
       "discovery_epics": [],
       "in_window": false,
@@ -8754,10 +8772,10 @@
         "TDI-15196|2026-05-20T11:33:16.770000-06:00",
         "TDI-15143|2026-05-13T09:14:53.062000-06:00",
         "TDI-15811|2026-06-09T04:11:42.933000-06:00",
-        "TDI-15704|2026-06-03T17:46:49.174000-06:00",
         "TDI-15709|2026-06-03T17:37:38.880000-06:00",
-        "TDI-15659|2026-05-21T03:00:35.520000-06:00",
+        "TDI-15704|2026-06-03T17:46:49.174000-06:00",
         "TDI-15660|2026-06-03T17:32:34.676000-06:00",
+        "TDI-15659|2026-05-21T03:00:35.520000-06:00",
         "TDI-15646|2026-06-08T04:09:45.309000-06:00",
         "TDI-15561|2026-06-09T08:28:32.210000-06:00",
         "TDI-15411|2026-06-03T10:37:17.042000-06:00",
@@ -8785,8 +8803,8 @@
         "TDI-16629|2026-07-20T05:47:44.336000-06:00",
         "TDI-15942|2026-07-10T07:59:53.693000-06:00",
         "TDI-15667|2026-07-09T10:42:21.536000-06:00",
-        "TDI-15447|2026-07-22T03:21:56.146000-06:00",
         "TDI-15445|2026-07-19T22:59:01.766000-06:00",
+        "TDI-15447|2026-07-22T03:21:56.146000-06:00",
         "TDI-15561|2026-07-15T02:06:50.999000-06:00",
         "TDI-15434|2026-06-30T00:32:50.344000-06:00",
         "TDI-15450|2026-07-20T05:09:56.360000-06:00",
@@ -8824,15 +8842,15 @@
         "TDI-16838|2026-09-05T02:54:47.490000-06:00",
         "TDI-16608|2026-08-11T12:09:56.616000-06:00",
         "TDI-16408|2026-08-19T01:57:37.291000-06:00",
-        "TDI-16626|2026-08-06T08:29:40.921000-06:00",
         "TDI-16371|2026-09-03T03:27:07-06:00",
+        "TDI-16626|2026-08-06T08:29:40.921000-06:00",
         "TDI-16344|2026-09-07T08:20:26.247000-06:00",
         "TDI-16313|2026-08-31T00:59:35.360000-06:00",
-        "TDI-16147|2026-09-01T23:09:46.198000-06:00",
         "TDI-15985|2026-08-12T09:20:12.215000-06:00",
-        "TDI-15838|2026-09-01T23:59:39.314000-06:00",
+        "TDI-16147|2026-09-01T23:09:46.198000-06:00",
         "TDI-15711|2026-09-03T11:57:16.446000-06:00",
         "TDI-15950|2026-09-09T07:42:22.884000-06:00",
+        "TDI-15838|2026-09-01T23:59:39.314000-06:00",
         "TDI-15631|2026-09-03T04:14:10.923000-06:00",
         "TDI-14213|2026-09-11T19:38:07.619000-06:00",
         "TDI-14026|2026-08-24T00:39:45.039000-06:00",
@@ -8871,14 +8889,14 @@
         "TDI-16407|2026-10-19T03:53:20.501000-06:00",
         "TDI-15880|2026-09-25T01:16:07.794000-06:00",
         "TDI-15839|2026-10-19T00:20:41.405000-06:00",
+        "TDI-16931|2026-10-14T04:08:50.745000-06:00",
         "TDI-17419|2026-10-16T09:33:11.156000-06:00",
         "TDI-17329|2026-10-13T11:03:44.300000-06:00",
-        "TDI-17393|2026-10-08T05:56:30.404000-06:00",
-        "TDI-17386|2026-10-13T06:48:26.929000-06:00",
-        "TDI-17333|2026-10-13T05:37:24.410000-06:00",
-        "TDI-16931|2026-10-14T04:08:50.745000-06:00",
-        "TDI-17472|2026-10-15T04:22:58.754000-06:00",
         "TDI-16868|2026-10-16T04:48:46.445000-06:00",
+        "TDI-17386|2026-10-13T06:48:26.929000-06:00",
+        "TDI-17393|2026-10-08T05:56:30.404000-06:00",
+        "TDI-17333|2026-10-13T05:37:24.410000-06:00",
+        "TDI-17472|2026-10-15T04:22:58.754000-06:00",
         "TDI-16528|2026-09-24T05:41:01.662000-06:00",
         "TDI-16183|2026-10-14T05:06:48.850000-06:00",
         "TDI-14038|2026-10-06T04:21:34.053000-06:00",
@@ -8915,8 +8933,8 @@
         "TDI-17109|2026-11-27T08:19:04.993000-07:00",
         "TDI-16311|2026-10-26T06:35:57.419000-06:00",
         "TDI-16297|2026-10-26T05:30:10.204000-06:00",
-        "TDI-16237|2026-12-04T12:10:56.251000-07:00",
         "TDI-16308|2026-11-24T02:04:33.907000-07:00",
+        "TDI-16237|2026-12-04T12:10:56.251000-07:00",
         "TDI-15951|2026-12-02T01:23:06.132000-07:00",
         "TDI-15356|2026-11-27T04:24:04.304000-07:00",
         "TDI-11534|2026-12-03T08:01:34.753000-07:00",
@@ -9070,7 +9088,7 @@
         "rd_product_area": "Comms-GCN",
         "sprint": "270226",
         "tech_owner": "Ujjwal Kumar",
-        "design_owner": null,
+        "design_owner": "Anushka Gopalkrishnan",
         "milestone_date": "2027-01-05",
         "url": "https://talkdesk.atlassian.net/browse/TDI-18360",
         "alloc_days": 3.0,
@@ -9128,7 +9146,7 @@
         "rd_product_area": "Comms-GCN",
         "sprint": "270226",
         "tech_owner": "Abhinav Rastogi",
-        "design_owner": null,
+        "design_owner": "Anushka Gopalkrishnan",
         "milestone_date": "2027-01-05",
         "url": "https://talkdesk.atlassian.net/browse/TDI-18359",
         "alloc_days": 5.0,
@@ -9508,7 +9526,7 @@
           {
             "key": "IC-13142",
             "summary": "[Discovery] Talkdesk SIP Interconnect - BYOC Inbound Call Identification and Authorization by Dialed Number",
-            "status": "To Do",
+            "status": "In Progress",
             "alloc_days": 8.0,
             "url": "https://talkdesk.atlassian.net/browse/IC-13142",
             "sprint": "261218 - IC"
